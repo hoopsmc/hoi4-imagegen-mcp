@@ -1,7 +1,7 @@
 //! The vanilla measurement the built-in family table is derived from.
 //!
 //! `data/vanilla-measurement.json` was produced by `scripts/measure_families.py` from the installed game
-//! (HOI4 1.19.5.0, every texture of the surveyed folders, pixels sampled). It is embedded here so that a
+//! (full run on HOI4 1.19.5.0, later measurements labelled per entry). It is embedded here so that a
 //! family's `source` text cites real counts, `hoi4.image_families` can show the distribution, and a unit test
 //! can fail the build when a re-measure changes what vanilla looks like (see `builtin.rs`).
 
@@ -245,8 +245,7 @@ mod tests {
         assert_eq!(text("textures_listing_sha256"), "4db4e8280fdb6b4bf1923b3bb6194b27c993dfa2aba95740f7f3325970165150");
     }
 
-    /// The equipment designer entries were measured later, on their own run on HOI4 1.20.1.0, and say so; every
-    /// other entry keeps the file's 1.19.5.0.
+    /// Each later survey names its own game build. Untouched entries still cite the full run.
     #[test]
     fn entries_measured_on_their_own_run_name_their_build() {
         let m = data();
@@ -254,7 +253,11 @@ mod tests {
             assert!(m.entry_game_version(id).starts_with("1.20.1.0"), "{id}: {}", m.entry_game_version(id));
             assert!(m.summary(id).unwrap().starts_with("Measured on HOI4 1.20.1.0 ("), "{id}");
         }
-        assert!(m.entry_game_version("focus_icon").starts_with("1.19.5.0"));
+        for id in ["focus_icon", "leader_portrait", "operative_portrait", "scientist_portrait"] {
+            assert!(m.entry_game_version(id).ends_with("Steam build id 27657223"), "{id}");
+            assert!(m.summary(id).unwrap().starts_with("Measured on HOI4 1.20.3.0 ("), "{id}");
+        }
+        assert!(m.entry_game_version("decision_icon").starts_with("1.19.5.0"));
         assert_eq!(m.dominant("tank_blueprint").unwrap(), ([508, 248], 81));
         assert_eq!(m.dominant("airframe_blueprint").unwrap(), ([508, 248], 290));
         assert_eq!(m.dominant("equipment_module_icon").unwrap(), ([56, 42], 139));

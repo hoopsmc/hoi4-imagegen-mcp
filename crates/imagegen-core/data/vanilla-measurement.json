@@ -40,11 +40,12 @@
    "texture_folders": [
     "gfx/interface/goals::^(goal|focus|untitl)"
    ],
-   "measured_texture_count": 2884,
+   "measured_texture_count": 2991,
    "canvas_dominant": "100x88",
-   "canvas_dominant_count": 2615,
+   "canvas_dominant_count": 2618,
    "canvas_distribution_top": {
-    "100x88": 2615,
+    "100x88": 2618,
+    "106x87": 97,
     "102x90": 28,
     "89x79": 20,
     "192x128": 17,
@@ -52,10 +53,9 @@
     "99x88": 12,
     "98x88": 11,
     "87x70": 9,
-    "95x85": 8,
-    "100x100": 8
+    "95x85": 8
    },
-   "canvas_distinct": 89,
+   "canvas_distinct": 91,
    "canvas_outlier_examples": {
     "84x85": "gfx/interface/goals/goal_continuous_air_production.dds",
     "88x91": "gfx/interface/goals/goal_continuous_non_factory_construct.dds",
@@ -67,43 +67,43 @@
     "88x89": "gfx/interface/goals/goal_continuous_repairments.dds"
    },
    "dds_tga_formats": {
-    "DDS A8R8G8B8 (uncompressed BGRA32)": 2881,
+    "DDS A8R8G8B8 (uncompressed BGRA32)": 2988,
     "DDS DX10 DXGI 91 B8G8R8A8_UNORM_SRGB": 3
    },
    "mipmap_counts": {
-    "1": 2878,
+    "1": 2985,
     "7": 6
    },
    "filename_first_token_top": {
-    "focus": 2782,
+    "focus": 2889,
     "goal": 102
    },
    "pixels": {
     "sampled": 48,
-    "median_fully_transparent_fraction": 0.2826,
-    "median_semi_transparent_fraction": 0.2135,
-    "median_opaque_fraction": 0.4894,
+    "median_fully_transparent_fraction": 0.3121,
+    "median_semi_transparent_fraction": 0.2115,
+    "median_opaque_fraction": 0.4649,
     "fraction_files_with_any_alpha_below_255": 1.0,
-    "median_border_ring_alpha": 0.4282,
+    "median_border_ring_alpha": 0.0253,
     "median_corner_alpha": 0.0,
     "median_content_margins_LTRB_px": [
-     4.5,
-     2.0,
-     4.5,
-     1.0
+     5.0,
+     3.0,
+     4.0,
+     3.0
     ],
-    "median_chroma_of_opaque_px": 36.8377,
-    "median_red_minus_blue": 29.947,
-    "median_luma": 50.0304,
+    "median_chroma_of_opaque_px": 30.0323,
+    "median_red_minus_blue": 23.2116,
+    "median_luma": 54.0894,
     "alpha_class": "transparent background"
    },
    "pixel_decode_failures": [],
    "registration": {
-    "sprite_count": 2957,
+    "sprite_count": 3065,
     "gfx_files": [
      [
       "base:interface/goals.gfx",
-      2951
+      3059
      ],
      [
       "int_dlc018:interface/tfv_goals.gfx",
@@ -111,14 +111,14 @@
      ]
     ],
     "sprite_block_types": {
-     "SpriteType": 2957
+     "SpriteType": 3065
     },
     "noOfFrames_values": {
-     "1(none)": 2957
+     "1(none)": 3065
     },
     "attribute_keys": {
-     "name": 2957,
-     "texturefile": 2957,
+     "name": 3065,
+     "texturefile": 3065,
      "legacy_lazy_load": 2,
      "effectfile": 1,
      "animation": 1
@@ -127,7 +127,7 @@
      "gfx/FX/buttonstate_onlydisable.lua": 1
     },
     "loadType_values": {},
-    "name_equals_GFX_plus_texture_stem_fraction": 0.988,
+    "name_equals_GFX_plus_texture_stem_fraction": 0.989,
     "name_vs_texture_mismatch_examples": [
      [
       "GFX_focus_smiling_buddha",
@@ -147,28 +147,30 @@
      ]
     ],
     "name_prefix_top": {
-     "GFX_focus": 2841,
+     "GFX_focus": 2949,
      "GFX_goal": 116
     },
     "frame_width_derivation": {},
     "companion_name_suffixes_found": {
      "_shine": 398,
-     "_alt_shine": 2,
+     "_alp_shine": 2,
+     "_historical_shine": 2,
+     "_inner_circle_shine": 1,
+     "_1_shine": 1,
+     "_completed_shine": 1,
      "_uap_shine": 1,
-     "_alp_shine": 1,
-     "_2_shine": 1,
-     "_historical_shine": 1
+     "_and_farmers_rise_shine": 1
     },
     "companion_examples": {
      "_shine": "GFX_focus_AFG_a_modern_economy_shine",
-     "_uap_shine": "GFX_focus_AST_the_ultimate_overseas_duty_uap_shine",
      "_alp_shine": "GFX_focus_AST_until_the_tide_of_battle_swings_alp_shine",
-     "_alt_shine": "GFX_focus_IRQ_found_the_state_company_for_iron_and_steel_alt_shine",
-     "_2_shine": "GFX_focus_generic_singapore_2_shine",
-     "_historical_shine": "GFX_focus_ger_reichskommisariats_historical_shine"
+     "_historical_shine": "GFX_focus_GER_remilitarize_the_rhineland_historical_shine",
+     "_inner_circle_shine": "GFX_focus_GER_wunderwaffe_inner_circle_shine",
+     "_1_shine": "GFX_focus_PRC_bolshevik_urbanization_1_shine",
+     "_completed_shine": "GFX_focus_PRC_bolshevik_urbanization_completed_shine"
     },
     "other_sprites_aliasing_family_textures": {
-     "count": 3256,
+     "count": 3365,
      "examples": [
       "GFX_goal_continuous_air_production_shine @ interface/goals_shine.gfx",
       "GFX_goal_continuous_non_factory_construct_shine @ interface/goals_shine.gfx",
@@ -179,7 +181,7 @@
     "last_name_token_vs_dominant_canvas": {
      "army": {
       "100x88": 36,
-      "94x77": 1
+      "106x87": 2
      },
      "navy": {
       "100x88": 22,
@@ -196,8 +198,9 @@
       "100x88": 15,
       "89x79": 2
      },
-     "king": {
-      "100x88": 16
+     "plan": {
+      "100x88": 17,
+      "106x87": 1
      }
     },
     "example_block_verbatim": "SpriteType = { \n name = \"GFX_focus_DEN_reorganize_sovaernet\"\n texturefile = \"gfx/interface/goals/focus_DEN_reorganize_sovaernet.dds\"\n }",
@@ -229,15 +232,15 @@
      "dir": "common/national_focus",
      "regex": "^\\s*icon\\s*=\\s*\"?([A-Za-z0-9_\\-\\.]+)\"?",
      "note": "focus `icon = GFX_x` (explicit GFX_ name, never implicitly prefixed); a focus may use `icon = { trigger = {...} icon = GFX_a }` blocks",
-     "occurrences": 11084,
-     "distinct": 3007,
-     "explicit_GFX_form_occurrences": 11084,
+     "occurrences": 11323,
+     "distinct": 3116,
+     "explicit_GFX_form_occurrences": 11323,
      "bare_form_occurrences": 0,
      "prefix_candidates_tried": [
       ""
      ],
      "distinct_resolution": {
-      "explicit_resolved": 3007
+      "explicit_resolved": 3116
      },
      "unresolved_examples": [],
      "top": [
@@ -262,10 +265,10 @@
      "dir": "common/national_focus",
      "regex": "^\\s*icon\\s*=\\s*(\\{)",
      "note": "count of conditional icon blocks (value is the brace, not resolved)",
-     "occurrences": 60,
+     "occurrences": 63,
      "distinct": 1,
      "explicit_GFX_form_occurrences": 0,
-     "bare_form_occurrences": 60,
+     "bare_form_occurrences": 63,
      "prefix_candidates_tried": [
       ""
      ],
@@ -278,7 +281,7 @@
      "top": [
       {
        "value": "{",
-       "uses": 60,
+       "uses": 63,
        "file": "common/national_focus/afghanistan.txt"
       }
      ]
@@ -299,7 +302,8 @@
    "shelf_files": {
     "icons/national_focus": 18
    },
-   "notes": []
+   "notes": [],
+   "measured_on_game_version": "1.20.3.0 (Operation Postern v1.20.3.0.bb4c (9926)); Steam build id 27657223"
   },
   {
    "id": "focus_shine",
@@ -4575,16 +4579,16 @@
      "dir": "common/characters",
      "regex": "^\\s*large\\s*=\\s*\"?([A-Za-z0-9_\\-\\.]+)\"?",
      "note": "operative character portraits via `portraits = { civilian = { large = GFX_portrait_... } }` (operative portraits sit in the same field)",
-     "occurrences": 2244,
-     "distinct": 2046,
-     "explicit_GFX_form_occurrences": 2242,
-     "bare_form_occurrences": 2,
+     "occurrences": 2275,
+     "distinct": 2074,
+     "explicit_GFX_form_occurrences": 2272,
+     "bare_form_occurrences": 3,
      "prefix_candidates_tried": [
       "GFX_"
      ],
      "distinct_resolution": {
-      "explicit_resolved": 1641,
-      "explicit_unresolved": 404,
+      "explicit_resolved": 1644,
+      "explicit_unresolved": 429,
       "bare_unresolved": 1
      },
      "unresolved_examples": [
@@ -4623,7 +4627,8 @@
    "shelf_files": {
     "portraits/operatives": 15
    },
-   "notes": []
+   "notes": [],
+   "measured_on_game_version": "1.20.3.0 (Operation Postern v1.20.3.0.bb4c (9926)); Steam build id 27657223"
   },
   {
    "id": "commander_trait_icon",
@@ -6790,11 +6795,11 @@
    "texture_folders": [
     "gfx/leaders"
    ],
-   "measured_texture_count": 1922,
+   "measured_texture_count": 1927,
    "canvas_dominant": "156x210",
-   "canvas_dominant_count": 1920,
+   "canvas_dominant_count": 1925,
    "canvas_distribution_top": {
-    "156x210": 1920,
+    "156x210": 1925,
     "155x210": 1,
     "156x209": 1
    },
@@ -6805,18 +6810,18 @@
     "156x209": "gfx/leaders/fin/portrait_fin_juho_kusti_paasikivi.dds"
    },
    "dds_tga_formats": {
-    "DDS A8R8G8B8 (uncompressed BGRA32)": 1488,
+    "DDS A8R8G8B8 (uncompressed BGRA32)": 1493,
     "DDS RGB16:7c00/3e0/1f/0": 364,
     "DDS R8G8B8 (uncompressed 24bpp, no alpha)": 69,
     "DDS DXT5": 1
    },
    "mipmap_counts": {
-    "1": 1500,
+    "1": 1505,
     "8": 403,
     "4": 19
    },
    "filename_first_token_top": {
-    "portrait": 1916,
+    "portrait": 1921,
     "leader": 2,
     "operative": 1,
     "usa": 1,
@@ -6837,18 +6842,18 @@
      0.0,
      0.0
     ],
-    "median_chroma_of_opaque_px": 33.7216,
-    "median_red_minus_blue": 29.3992,
-    "median_luma": 117.8073,
+    "median_chroma_of_opaque_px": 34.4994,
+    "median_red_minus_blue": 31.6951,
+    "median_luma": 118.3858,
     "alpha_class": "mostly opaque with soft/partial alpha"
    },
    "pixel_decode_failures": [],
    "registration": {
-    "sprite_count": 2637,
+    "sprite_count": 2641,
     "gfx_files": [
      [
       "base:interface/_leader_portraits.gfx",
-      1235
+      1239
      ],
      [
       "dlc028:interface/lar_portraits.gfx",
@@ -6880,19 +6885,19 @@
      ]
     ],
     "sprite_block_types": {
-     "spriteType": 2109,
+     "spriteType": 2113,
      "SpriteType": 528
     },
     "noOfFrames_values": {
-     "1(none)": 2637
+     "1(none)": 2641
     },
     "attribute_keys": {
-     "name": 2637,
-     "texturefile": 2637
+     "name": 2641,
+     "texturefile": 2641
     },
     "effectFile_values": {},
     "loadType_values": {},
-    "name_equals_GFX_plus_texture_stem_fraction": 0.626,
+    "name_equals_GFX_plus_texture_stem_fraction": 0.627,
     "name_vs_texture_mismatch_examples": [
      [
       "GFX_portrait_operative_unknown",
@@ -6912,7 +6917,7 @@
      ]
     ],
     "name_prefix_top": {
-     "GFX_portrait": 2313,
+     "GFX_portrait": 2317,
      "GFX_Portrait": 213,
      "GFX_RAJ": 25,
      "GFX_AST": 24,
@@ -6921,19 +6926,17 @@
     },
     "frame_width_derivation": {},
     "companion_name_suffixes_found": {
-     "_small": 208,
-     "_civilian_small": 8,
-     "_military_small": 7,
+     "_small": 212,
+     "_civilian_small": 5,
+     "_military_small": 4,
      "_admiral_small": 1,
-     "_smalll": 1,
      "_old_small": 1
     },
     "companion_examples": {
      "_small": "GFX_AST_Eric Campbell_small",
      "_admiral_small": "GFX_Portrait_hungary_miklos_horthy_admiral_small",
-     "_smalll": "GFX_portrait_JAP_abe_isoo_smalll",
-     "_civilian_small": "GFX_portrait_JAP_emperor_yasuhito_civilian_small",
-     "_military_small": "GFX_portrait_JAP_emperor_yasuhito_military_small",
+     "_civilian_small": "GFX_portrait_HUN_matyas_rakosi_civilian_small",
+     "_military_small": "GFX_portrait_HUN_matyas_rakosi_military_small",
      "_old_small": "GFX_portrait_spain_francisco_franco_old_small"
     },
     "other_sprites_aliasing_family_textures": {
@@ -6980,13 +6983,13 @@
     ]
    },
    "sprites_with_missing_texture": {
-    "count": 34,
+    "count": 33,
     "examples": [
      "GFX_portrait_GRE_napoleon_zervas -> gfx/leaders/GRE/portrait_gre_napoleon_zervas.dds",
      "GFX_portrait_GRE_aristotle_onassis -> gfx/leaders/GRE/portrait_gre_aristotle_onassis.dds",
      "GFX_portrait_TUR_fakhri_pasha -> gfx/leaders/TUR/portrait_tur_fakhri_pasha.dds",
-     "GFX_portrait_Ihsan_Nuri_Pasa -> gfx/leaders/KUR/portrait_kur_ihsan_nuri.dds",
-     "GFX_portrait_JAP_yoshio_kodama_scientist -> gfx/leaders/JAP/portrait_JAP_yoshio_kodama_scientist.dds"
+     "GFX_portrait_JAP_yoshio_kodama_scientist -> gfx/leaders/JAP/portrait_JAP_yoshio_kodama_scientist.dds",
+     "GFX_portrait_JAP_yuzuru_hiraga_scientist -> gfx/leaders/JAP/portrait_JAP_yuzuru_hiraga_scientist.dds"
     ]
    },
    "script_references": [
@@ -6994,16 +6997,16 @@
      "dir": "common/characters",
      "regex": "^\\s*large\\s*=\\s*\"?([A-Za-z0-9_\\-\\.]+)\"?",
      "note": "characters: `portraits = { civilian|army|navy = { large = GFX_portrait_... small = GFX_...} }`",
-     "occurrences": 2244,
-     "distinct": 2046,
-     "explicit_GFX_form_occurrences": 2242,
-     "bare_form_occurrences": 2,
+     "occurrences": 2275,
+     "distinct": 2074,
+     "explicit_GFX_form_occurrences": 2272,
+     "bare_form_occurrences": 3,
      "prefix_candidates_tried": [
       "GFX_"
      ],
      "distinct_resolution": {
-      "explicit_resolved": 1641,
-      "explicit_unresolved": 404,
+      "explicit_resolved": 1644,
+      "explicit_unresolved": 429,
       "bare_unresolved": 1
      },
      "unresolved_examples": [
@@ -7034,10 +7037,10 @@
      "dir": "common/country_leader",
      "regex": "^\\s*sprite\\s*=\\s*\"?([A-Za-z0-9_\\-\\.]+)\"?",
      "note": "legacy country_leader `sprite`",
-     "occurrences": 1553,
+     "occurrences": 1611,
      "distinct": 17,
      "explicit_GFX_form_occurrences": 0,
-     "bare_form_occurrences": 1553,
+     "bare_form_occurrences": 1611,
      "prefix_candidates_tried": [
       "GFX_"
      ],
@@ -7054,17 +7057,17 @@
      "top": [
       {
        "value": "13",
-       "uses": 1100,
+       "uses": 1140,
        "file": "common/country_leader/00_traits.txt"
       },
       {
        "value": "10",
-       "uses": 129,
+       "uses": 139,
        "file": "common/country_leader/00_traits.txt"
       },
       {
        "value": "5",
-       "uses": 69,
+       "uses": 73,
        "file": "common/country_leader/00_traits.txt"
       }
      ]
@@ -7087,7 +7090,8 @@
     "portraits/leaders": 18,
     "portraits/commanders": 18
    },
-   "notes": []
+   "notes": [],
+   "measured_on_game_version": "1.20.3.0 (Operation Postern v1.20.3.0.bb4c (9926)); Steam build id 27657223"
   },
   {
    "id": "scientist_portrait",
@@ -7214,7 +7218,8 @@
     ]
    },
    "shelf_files": {},
-   "notes": []
+   "notes": [],
+   "measured_on_game_version": "1.20.3.0 (Operation Postern v1.20.3.0.bb4c (9926)); Steam build id 27657223"
   },
   {
    "id": "event_picture_report",
