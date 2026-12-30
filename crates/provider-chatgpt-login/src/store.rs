@@ -25,6 +25,8 @@ use std::io::Write;
 use std::path::{Path, PathBuf};
 
 use imagegen_core::config::EnvSource;
+#[cfg(all(unix, not(target_os = "macos")))]
+use keyring_core as keyring;
 use serde::{Deserialize, Serialize};
 
 /// Environment variable that forces the file store at a path (tests, portable installs).
@@ -239,16 +241,35 @@ fn delete_file(path: &Path) -> Result<bool, String> {
     }
 }
 
+#[cfg(any(windows, target_os = "macos"))]
+fn platform_entry(service: &str, name: &str) -> keyring::Result<keyring::Entry> {
+    keyring::Entry::new(service, name)
+}
+
+#[cfg(all(unix, not(target_os = "macos")))]
+fn platform_entry(service: &str, name: &str) -> keyring::Result<keyring::Entry> {
+    // Match keyring 3's target on both reads and writes. Omitting it searches across targets.
+    let store: std::sync::Arc<keyring::CredentialStore> = dbus_secret_service_keyring_store::Store::new()?;
+    let modifiers = std::collections::HashMap::from([("target", "default")]);
+    keyring::Entry::new_in_store_with_modifiers(&store, service, name, &modifiers)
+}
+
 fn entry(name: &str) -> Result<keyring::Entry, String> {
-    keyring::Entry::new(SERVICE, name).map_err(|e| format!("credential store: {e}"))
+    platform_entry(SERVICE, name).map_err(|e| format!("credential store: {e}"))
 }
 
 fn keychain_usable() -> bool {
-    matches!(entry("probe").map(|e| e.get_password()), Ok(Ok(_)) | Ok(Err(keyring::Error::NoEntry)))
+    get("probe").is_ok()
 }
 
 fn get(name: &str) -> Result<Option<String>, String> {
-    match entry(name)?.get_password() {
+    read_password(SERVICE, name)
+}
+
+/// Read an OS credential for the login provider or Setup's API key fallback.
+pub fn read_password(service: &str, name: &str) -> Result<Option<String>, String> {
+    let entry = platform_entry(service, name).map_err(|e| format!("credential store: {e}"))?;
+    match entry.get_password() {
         Ok(v) => Ok(Some(v)),
         Err(keyring::Error::NoEntry) => Ok(None),
         Err(e) => Err(format!("credential store: {e}")),
