@@ -15,35 +15,41 @@
 <p align="center">
   <a href="https://github.com/hoopsmc/hoi4-imagegen-mcp/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/hoopsmc/hoi4-imagegen-mcp?label=Release&logo=github&color=2ea44f"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/hoopsmc/hoi4-imagegen-mcp"></a>
+  <a href="https://discord.gg/rAXesGcT2t"><img alt="Discord" src="https://img.shields.io/badge/Discord-Join%20Community-7289da?logo=discord&logoColor=white"></a>
   <a href="https://www.youtube.com/@ChaosRedux"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-Chaos%20Redux-ff0000?logo=youtube&logoColor=white"></a>
   <a href="https://ko-fi.com/hoopsmccann"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support%20the%20Project-ff5e5b?logo=kofi&logoColor=white"></a>
+  <a href="https://github.com/hoopsmc/hoi4-imagegen-mcp/issues"><img alt="Issues" src="https://img.shields.io/badge/Bugs%20%26%20Ideas-Issues-24292f?logo=github&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <a href="#hoi4-factory-tools">Tools</a> ·
+  <a href="#hoi4-factory-tools">Compare tools</a> ·
   <a href="https://hoi4factory.app/wiki/tools/imagegen">Imagegen wiki</a> ·
   <a href="#quick-start">Quick start</a> ·
+  <a href="docs/gallery/big/README.md">Gallery</a> ·
   <a href="#mcp-tool-reference">MCP tools</a> ·
   <a href="#providers-and-the-chatgpt-login">Providers</a> ·
   <a href="#documentation">Documentation</a> ·
   <a href="docs/reference.md">Reference</a> ·
-  <a href="docs/rules-and-terms.md">Rules and terms</a> ·
-  <a href="https://github.com/hoopsmc/hoi4-imagegen-mcp/issues">Issues</a>
+  <a href="docs/rules-and-terms.md">Rules and terms</a>
 </p>
 
-In [HOI4 Agentic Setup](#quick-start), select **Install hoi4-imagegen**. Then ask your coding agent for an image and describe where it belongs in the mod.
+In [HOI4 Agentic Setup](#quick-start), select **Install hoi4-imagegen**. Your coding agent can then generate artwork for the mod.
 
 [![HOI4 artwork by family, including focus icons and national spirits](https://hoi4factory.app/img/workshop/gallery-hoi4.gif)](docs/gallery/big/README.md)
 
 ## What it does
 
-Ask for a focus icon, a news picture or a flag. Imagegen shows the cost before generation and selects style references from your mod first, then the kit and finally the game. A [style pack](docs/reference.md#style-packs) lets you reuse the same look across asset types.
+For each asset request, HOI4 Imagegen plans the job, shows the cost, calls an image provider, fits the result to the exact HOI4 canvas, runs the family's own processing, checks the file, lets a reviewer approve it and installs a real DDS or TGA file with a sprite snippet and a provenance record.
 
-Each type has its own dimensions, naming rules and processing steps. A focus icon measures 100 × 88 pixels, a news picture 397 × 153 and a flag 82 × 52. After you approve the checked file, Imagegen installs the DDS or TGA in your mod with a sprite definition and a record of how it was made. It leaves existing files intact.
+* **Every asset has a family.** The family alone selects the canvas, frames, naming, style references, processing and checks.
+* **Measured from the game.** Sizes come from the installed game (HOI4 1.19.5.0, and 1.20.1.0 for the families added in 1.0.0), not from guesses. A focus icon is 100x88, a news picture 397x153, a flag 82x52.
+* **Processing cannot be skipped.** Each family has a fixed chain that the tool appends itself.
+* **Install is gated.** Validation passed, a review approved this exact file, and nothing changed since. Installation stays inside the mod project and leaves existing files intact.
+* **Style from your mod first.** A plan picks style references from your own pinned styles and assets, then the kit's shelf, then vanilla art. A [style pack](docs/reference.md#style-packs) carries a mod's own house style across every family it restyles.
 
 ## Examples
 
-Imagegen made these examples through the ChatGPT login. Small images are enlarged by whole numbers so you can see the details.
+Every image below was made by the tool on the ChatGPT login, then processed and validated by it and passed by its check against the game's own art. They are shown on a dark tile, enlarged by whole numbers when small, and are not retouched.
 
 | Focus icon (100x88) | Leader portrait (156x210) | Faction logo (two frames) |
 |:---:|:---:|:---:|
@@ -53,7 +59,7 @@ Imagegen made these examples through the ChatGPT login. Small images are enlarge
 |:---:|:---:|:---:|
 | <img src="docs/gallery/news_event.webp" alt="News event picture" width="397"> | <img src="docs/gallery/report_event.webp" alt="Report event card" width="210"> | <img src="docs/gallery/technology.webp" alt="Technology picture" width="292"> |
 
-The [gallery](docs/gallery/big/README.md) compares the results with art from the game and includes examples in the styles of *The New Order* and *The Fire Rises*. The [asset reference](docs/families.md) covers 52 still image types and four animated sprites.
+See many more in the [gallery](docs/gallery/big/README.md): every family beside vanilla references from the game, plus sections in the style of *The New Order* and *The Fire Rises*. It grows as more runs finish. The [documentation](docs/families.md) covers the 52 still families, each with its canvas, the names the game looks up, the processing chain, the checks, an example call and a current example, and the 4 animated sprites.
 
 [![Four sprite animations showing a cog, frame, lamp and chevrons](https://hoi4factory.app/blog/hoi4-imagegen/loop-sprites.jpg)](https://hoi4factory.app/blog/hoi4-imagegen/loop-sprites.mp4)
 
