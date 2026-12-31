@@ -270,44 +270,6 @@
    ]
   },
   {
-   "family": "idea_concern",
-   "group": "icon",
-   "tool": "hoi4.image_icon",
-   "image": "docs/gallery/idea_concern.webp",
-   "sha256": "4b7e5819f5e67a4fac8b55c8682f4ea0ac98d3704c0deaa4bcef58c940f59391",
-   "encoding": "lossless WebP",
-   "native_size": [
-    64,
-    64
-   ],
-   "enlarged": 4,
-   "asset": "ration_crisis",
-   "made_by": "hoi4-imagegen",
-   "brief": "An empty bread basket with a single cracked loaf and a ration card, a national hardship, painted in the dark, muted Hearts of Iron IV style",
-   "prompt": "Create one Hearts of Iron IV industrial concern or manufacturer idea picture: An empty bread basket with a single cracked loaf and a ration card, a national hardship, painted in the dark, muted Hearts of Iron IV style\n\nRequirements:\n- One centred subject with a strong, simple silhouette that stays readable at 64x64 pixels.\n- Painterly, slightly aged texture in the style of Hearts of Iron IV interface art, with readable contrast.\n- Real transparent background: no backdrop, no frame, no border, no plate behind the subject.\n- Leave a small empty margin around the subject.\n\nStyle:\n- Match the mod's own reference shelf for industrial concern or manufacturer idea picture art: moderately muted, mid-tone palette dominated by black, dark grey and grey; little or no dark outline; crisp, detailed texture; about 47% of the canvas covered by the subject (measured on 15 images).\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n\nAvoid: text; letters or numbers; watermark or signature; a drawn checkerboard pattern; a frame or border.\n\nProduce exactly one image.\n",
-   "prompt_sha256": "44acd86f495a72b7bfea3e51cb0a3dfa22a81c5b16ece042e61804e4414ac812",
-   "provider": "chatgpt_login",
-   "model": "gpt-6-luna",
-   "reasoning_effort": "high",
-   "image_tool_model": "gpt-image-2-codex",
-   "image_quality": "medium",
-   "source_image_size": "1254x1254",
-   "date": "2026-11-02T13:51:48Z",
-   "candidate_id": "gallery.ration_crisis-v1",
-   "source_pixels_sha256": "d9bcd3ff212d27e1a6b7cb71129fcd523386f507b997f7ef54d3bc3daf084fd4",
-   "processed_pixels_sha256": "6e30bccee2b1f5e33b271e78df951836fd193390180b06b6d66915f357f3e8b9",
-   "recipe": {
-    "id": "icon",
-    "version": 1
-   },
-   "installed_files": [
-    {
-     "path": "gfx/interface/ideas/gallery/concerns/idea_ration_crisis.dds",
-     "sha256": "492e1374bdb3fedbc4624d68f2513c65280e933393eb8809a308a89662725a3b"
-    }
-   ]
-  },
-  {
    "family": "idea_spirit",
    "group": "icon",
    "tool": "hoi4.image_icon",

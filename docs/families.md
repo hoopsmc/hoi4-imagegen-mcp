@@ -350,8 +350,6 @@ common/game_rules/00_game_rules.txt:305 icon = "GFX_coups" -> interface/game_rul
 
 ### idea_concern
 
-<img src="gallery/idea_concern.webp" alt="Example idea_concern asset made by hoi4-imagegen" width="192">
-
 | | |
 |---|---|
 | Group and tool | icon, `hoi4.image_icon` |

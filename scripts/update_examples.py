@@ -17,6 +17,7 @@ from PIL import Image
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import make_gallery_big as m  # noqa: E402
+import hide_families  # noqa: E402
 
 TILE = (38, 39, 46)
 # hand picks for the README's six examples (varied focus frames, 0.3.3 technology side view)
@@ -46,7 +47,7 @@ def main(repo, only=None):
     manifest = json.load(open(os.path.join(big, "manifest.json"), encoding="utf-8"))["images"]
     by_fam = {}
     for e in manifest:
-        if e["section"] == "vanilla":
+        if e["section"] == "vanilla" and e["family"] not in hide_families.hidden():
             by_fam.setdefault(e["family"], []).append(e)
     gallery = os.path.join(repo, "docs", "gallery")
     fams_md = os.path.join(repo, "docs", "families.md")

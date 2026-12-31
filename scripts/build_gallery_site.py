@@ -26,8 +26,9 @@ from PIL import Image
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import make_gallery_big as m  # noqa: E402
+import hide_families  # noqa: E402
 
-HELD = set()  # families waiting for a later build (the four held for 0.3.4 ran on it on 2026-11-06)
+HELD = hide_families.hidden()  # families kept out of the public gallery, see hide_families.py
 CACHE = os.path.join(m.WORK, "vanilla-check-cache.json")
 COMPARE = os.environ.get("GALLERY_COMPARE", "")
 MIN_BUILD = "0.3.4"  # older processing is hidden unless the image was processed again on a current build
