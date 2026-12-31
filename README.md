@@ -9,28 +9,17 @@
 </p>
 
 <p align="center">
-  <a href="https://hoi4factory.app"><img src="https://hoi4factory.app/img/workshop/cards/website.gif" width="100%" alt="HOI4 Factory website · Tools, downloads and tutorials"></a>
+  <a href="https://hoi4factory.app"><img src="https://hoi4factory.app/img/workshop/cards/website.gif" width="100%" alt="HOI4 Factory website"></a>
+  <a href="https://docs.hoi4factory.app/hoi4-imagegen/"><img src="https://hoi4factory.app/img/workshop/cards/docs.gif" width="100%" alt="Documentation"></a>
+  <a href="https://discord.gg/rAXesGcT2t"><img src="https://hoi4factory.app/img/workshop/cards/discord.gif" width="100%" alt="HOI4 Factory Discord"></a>
+  <a href="https://www.youtube.com/@ChaosRedux"><img src="https://hoi4factory.app/img/workshop/cards/youtube.gif" width="100%" alt="Chaos Redux on YouTube"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/hoopsmc/hoi4-imagegen-mcp/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/hoopsmc/hoi4-imagegen-mcp?label=Release&logo=github&color=2ea44f"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/hoopsmc/hoi4-imagegen-mcp"></a>
-  <a href="https://discord.gg/rAXesGcT2t"><img alt="Discord" src="https://img.shields.io/badge/Discord-Join%20Community-7289da?logo=discord&logoColor=white"></a>
-  <a href="https://www.youtube.com/@ChaosRedux"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-Chaos%20Redux-ff0000?logo=youtube&logoColor=white"></a>
   <a href="https://ko-fi.com/hoopsmccann"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support%20the%20Project-ff5e5b?logo=kofi&logoColor=white"></a>
   <a href="https://github.com/hoopsmc/hoi4-imagegen-mcp/issues"><img alt="Issues" src="https://img.shields.io/badge/Bugs%20%26%20Ideas-Issues-24292f?logo=github&logoColor=white"></a>
-</p>
-
-<p align="center">
-  <a href="#hoi4-factory-tools">Compare tools</a> ·
-  <a href="https://hoi4factory.app/wiki/tools/imagegen">Imagegen wiki</a> ·
-  <a href="#quick-start">Quick start</a> ·
-  <a href="docs/gallery/big/README.md">Gallery</a> ·
-  <a href="#mcp-tool-reference">MCP tools</a> ·
-  <a href="#providers-and-the-chatgpt-login">Providers</a> ·
-  <a href="#documentation">Documentation</a> ·
-  <a href="docs/reference.md">Reference</a> ·
-  <a href="docs/rules-and-terms.md">Rules and terms</a>
 </p>
 
 In [HOI4 Agentic Setup](#quick-start), select **Install hoi4-imagegen**. Your coding agent can then generate artwork for the mod.
@@ -62,10 +51,6 @@ Every image below was made by the tool on the ChatGPT login, then processed and 
 See many more in the [gallery](docs/gallery/big/README.md): every family beside vanilla references from the game, plus sections in the style of *The New Order* and *The Fire Rises*. It grows as more runs finish. The [documentation](docs/families.md) covers the 52 still families, each with its canvas, the names the game looks up, the processing chain, the checks, an example call and a current example, and the 4 animated sprites.
 
 [![Four sprite animations showing a cog, frame, lamp and chevrons](https://hoi4factory.app/blog/hoi4-imagegen/loop-sprites.jpg)](https://hoi4factory.app/blog/hoi4-imagegen/loop-sprites.mp4)
-
-<p align="center">
-  <a href="https://discord.gg/rAXesGcT2t"><img src="https://hoi4factory.app/img/workshop/cards/discord.gif" width="100%" alt="Join the HOI4 Factory Discord"></a>
-</p>
 
 ## Quick start
 
@@ -147,6 +132,8 @@ Before you use the login, know that it calls a ChatGPT backend that OpenAI does 
 
 ## HOI4 Factory tools
 
+The wiki has a guide to [this tool](https://hoi4factory.app/wiki/tools/imagegen) and to [all the others](https://hoi4factory.app/wiki/tools).
+
 | Tool | What it does | How to get it |
 | --- | --- | --- |
 | [HOI4 Agentic Setup](https://github.com/hoopsmc/HOI4-Mod-Setup) | Creates a mod or updates an existing project. | [Desktop app](https://hoi4factory.app/downloads) or [browser ZIP export](https://hoi4factory.app/setup/) |
@@ -163,10 +150,6 @@ Before you use the login, know that it calls a ChatGPT backend that OpenAI does 
 The kit’s art skills call the `hoi4.image_*` tools. Imagegen uses the [Agent Tools](https://github.com/hoopsmc/hoi4-agent-tools) engine to trace sprite references during an audit.
 
 ## Documentation
-
-<p align="center">
-  <a href="https://docs.hoi4factory.app/hoi4-imagegen/"><img src="https://hoi4factory.app/img/workshop/cards/docs.gif" width="100%" alt="Open the hoi4-imagegen documentation"></a>
-</p>
 
 * [How-to](docs/how-to.md): sign in, make a first image, fix problems, make a style pack
 * [Family catalogue](docs/families.md): the still families with real examples, and the [animated sprites](docs/families.md#animated-sprites)
