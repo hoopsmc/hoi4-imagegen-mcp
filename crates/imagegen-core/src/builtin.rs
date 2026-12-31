@@ -1427,8 +1427,10 @@ mod tests {
                 assert!(p.source.starts_with("Not measured in vanilla"), "{f}: {}", p.source);
                 assert!(p.canvas == [0, 0], "{f}: a family nobody measured has a mod-defined canvas");
             } else {
-                assert!(p.source.contains("1.19.5.0") || p.source.contains("1.20.1.0"), "{f}: {}", p.source);
-                assert!(p.source.contains("Measured on HOI4"), "{f}");
+                for id in m::entries_of(*f) {
+                    let version = data().entry_game_version(id).split_whitespace().next().unwrap();
+                    assert!(p.source.contains(&format!("Measured on HOI4 {version} ({id})")), "{f}: {}", p.source);
+                }
             }
         }
     }

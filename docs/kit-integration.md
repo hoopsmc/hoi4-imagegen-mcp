@@ -50,7 +50,7 @@ The processing recipe of a family (`icon`, `report_card`, `achievement`...) is n
 
 ## Rows
 
-The built-in defaults are the vanilla-measured values of HOI4 1.19.5.0 (`crates/imagegen-core/data/vanilla-measurement.json`), one row per family. A kit row overrides any of them. A mod keeps the sizes it chose (for example 94x86 for focus, 64x64 for ideas and 32x32 for decisions) by listing them in its own `.tools/gfx/profiles.json`, and `hoi4.image_families` then shows the override next to the vanilla value. Examples:
+The built-in defaults come from the game build listed for each measured family (`crates/imagegen-core/data/vanilla-measurement.json`), one row per family. A kit row overrides any of them. A mod keeps the sizes it chose (for example 94x86 for focus, 64x64 for ideas and 32x32 for decisions) by listing them in its own `.tools/gfx/profiles.json`, and `hoi4.image_families` then shows the override next to the vanilla value. Examples:
 
 ```json
 "focus": {

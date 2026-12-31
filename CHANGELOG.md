@@ -4,6 +4,7 @@ Each release on [GitHub Releases](https://github.com/hoopsmc/hoi4-imagegen-mcp/r
 
 ## 1.1.0 (unreleased)
 
+- `hoi4.image_families` now shows the counts from HOI4 1.20.3.0 for focus icons and leader, operative and scientist portraits. The usual sizes are still 100x88 for focus icons and 156x210 for portraits.
 - `comfy batch run --max-usd` caps that run alone. Before, everything spent earlier counted against it, so a cap of 0.30 refused a run that cost 0.13. The saved spend cap (`comfy cap`, 1.00 by default) still covers all spending together and `--max-usd` no longer raises it.
 - A generation needs `made_by`: a group tool with `approve`, `hoi4.image_generate`, and `hoi4.image_set` and `hoi4.image_reskin` with `generate` are refused without it (`made_by_required`), and so is `hoi4.image_regenerate`, or a picks file with a regeneration: `made_by` names the agent that runs it, never the person who picked. A picture whose plan has no `made_by` is approved only with `override_vanilla_check` and an `override_reason` (`review_maker_unknown`).
 - ChatGPT sign-in: a renewal answered `400 invalid_grant` is a sign-out and is not asked again. Reading, replacing and removing the stored sign-in wait for a running renewal, so `login --force` and `logout` are not undone by it, and that wait ends after two minutes.
