@@ -139,7 +139,7 @@ Every tool is also on the command line: `hoi4-imagegen call <tool> '<json>'`. Th
 | ComfyUI on your computer | `hoi4-imagegen comfy use local`, or an endpoint in the project config |
 | ComfyUI on a RunPod Pod (`comfy batch`, verified on real RunPod) | `RUNPOD_API_KEY`. Portraits for a list on one Pod that is terminated at the end. No RunPod account yet? Open one through [a referral link](https://runpod.io/?ref=9t44ghaf). See [the how-to](docs/how-to.md#portraits-for-a-whole-list) |
 
-Once you have signed in, the ChatGPT login is the default provider on your machine. A provider named in a plan, a style profile or the project config wins. Keys come from the environment, or from the credential store where HOI4 Agentic Setup saved them, and are never written into a project file.
+Once you have signed in, the ChatGPT login is the default provider on your machine. A provider named in a plan, a style profile or the project config wins. Keys come from the environment, or from the credential store where [HOI4 Agentic Setup](https://github.com/hoopsmc/HOI4-Mod-Setup) saved them, and are never written into a project file.
 
 **Which image model.** The ChatGPT sign-in route uses ChatGPT's current image model, and the backend picks it. The OpenAI API route defaults to GPT-Image 2.6 Flare for icons and small sprites and GPT-Image 2.6 Sunburst for edits, larger images, portraits, animations and model references. A model you name always wins.
 
@@ -150,17 +150,17 @@ Before you use the login, know that it calls a ChatGPT backend that OpenAI does 
 | Tool | What it does | How to get it |
 | --- | --- | --- |
 | [HOI4 Agentic Setup](https://github.com/hoopsmc/HOI4-Mod-Setup) | Creates a mod or updates an existing project. | [Desktop app](https://hoi4factory.app/downloads) or [browser ZIP export](https://hoi4factory.app/setup/) |
-| [Agentic HOI4 Modding](https://github.com/hoopsmc/Agentic-HOI4-Modding) | Gives a coding agent HOI4 skills, specialist agents and an offline wiki. | Desktop or browser Setup |
-| [HOI4 Agent Tools](https://github.com/hoopsmc/hoi4-agent-tools) | Checks scripts and previews focus trees, maps and interfaces. | Desktop Setup |
-| [HOI4 Imagegen](https://github.com/hoopsmc/hoi4-imagegen-mcp) | Makes icons, flags and event art in game formats. | Desktop Setup |
-| [HOI4 Portraits for ComfyUI](https://github.com/hoopsmc/comfyui-hoi4-portraits) | Turns reference photos into painted leader portraits. | Desktop Setup with ComfyUI or RunPod |
-| [HOI4 Blender Tools](https://github.com/hoopsmc/hoi4-blender-tools) | Imports, checks and exports models and animations. | Desktop Setup’s 3D workflow or separate add-on |
-| [HOI4 Live Tools](https://github.com/hoopsmc/HOI4-Live-Tools) | Lets an agent playtest a mod in the running game. | Desktop Setup on Windows and macOS. Separate Linux reader |
+| [Agentic HOI4 Modding](https://github.com/hoopsmc/Agentic-HOI4-Modding) | Gives a coding agent HOI4 skills, specialist agents and an offline wiki. | [Desktop](https://hoi4factory.app/downloads) or [browser Setup](https://hoi4factory.app/setup/) |
+| [HOI4 Agent Tools](https://github.com/hoopsmc/hoi4-agent-tools) | Checks scripts and previews focus trees, maps and interfaces. | [Desktop Setup](https://hoi4factory.app/downloads) |
+| [HOI4 Imagegen](https://github.com/hoopsmc/hoi4-imagegen-mcp) | Makes icons, flags and event art in game formats. | [Desktop Setup](https://hoi4factory.app/downloads) |
+| [HOI4 Portraits for ComfyUI](https://github.com/hoopsmc/comfyui-hoi4-portraits) | Turns reference photos into painted leader portraits. | [Desktop Setup](https://hoi4factory.app/downloads) with ComfyUI or RunPod |
+| [HOI4 Blender Tools](https://github.com/hoopsmc/hoi4-blender-tools) | Imports, checks and exports models and animations. | [Desktop Setup](https://hoi4factory.app/downloads)’s 3D workflow or separate add-on |
+| [HOI4 Live Tools](https://github.com/hoopsmc/HOI4-Live-Tools) | Lets an agent playtest a mod in the running game. | [Desktop Setup](https://hoi4factory.app/downloads) on Windows and macOS. Separate Linux reader |
 | [HOI4 Script Extender](https://github.com/hoopsmc/hoi4-script-extender) | Lets scripts react to battles and change terrain. | [Downloads and supported platforms](https://github.com/hoopsmc/hoi4-script-extender/releases/latest) |
 | [HOI4 Engine Accelerator](https://github.com/hoopsmc/hoi4-engine-accelerator) | Explores faster simulation for playtests. | Experimental, no release yet |
 | [ChaosX Bot](https://github.com/hoopsmc/chaosx-discord-bot) | Answers questions about Chaos Redux and Factory tools in Discord. | Separate Discord bot |
 
-The kit’s art skills call the `hoi4.image_*` tools. Imagegen uses the Agent Tools engine to trace sprite references during an audit.
+The kit’s art skills call the `hoi4.image_*` tools. Imagegen uses the [Agent Tools](https://github.com/hoopsmc/hoi4-agent-tools) engine to trace sprite references during an audit.
 
 ## Documentation
 
@@ -173,7 +173,7 @@ The kit’s art skills call the `hoi4.image_*` tools. Imagegen uses the Agent To
 * [Reference](docs/reference.md): families, processing chains, names the game looks up, style references, validation, install and project config
 * [ChatGPT login](docs/chatgpt-login.md), [rules and terms](docs/rules-and-terms.md), [kit integration](docs/kit-integration.md), [test layers](docs/testing.md), [recipes](examples/recipes.md), [agent skill](skill/hoi4-imagegen/SKILL.md)
 * [Gallery](docs/gallery/big/README.md)
-* [docs.hoi4factory.app](https://docs.hoi4factory.app): docs for all HOI4 Factory tools
+* [docs.hoi4factory.app](https://docs.hoi4factory.app): docs for all [HOI4 Factory](https://hoi4factory.app) tools
 
 AI-generated art in a mod: disclosing it is recommended, the ledger records provider, model, date and prompt for every asset, and portraits of real people raise personal-rights questions. Read [rules and terms](docs/rules-and-terms.md).
 
