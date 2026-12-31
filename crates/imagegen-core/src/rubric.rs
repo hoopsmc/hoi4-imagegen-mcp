@@ -25,7 +25,7 @@ const ICON: &[Question] = &[
     ("family_form", "Does it have the family's vanilla form stated in the plan rules (for example a focus plaque, a decision category disc, a raid pictogram, a trait ribbon medal, blueprint line art, or a loose subject)?"),
     ("silhouette_clear", "Is the silhouette clear and simple?"),
     ("style_matches_references", "Does the painting style match the approved references side by side?"),
-    ("no_text_or_watermark", "Is the art free of text, letters, numbers, signatures and watermarks?"),
+    ("no_text_or_watermark", "Is the art free of signatures and watermarks, and of text, letters or numbers the family's form does not call for?"),
     ("no_unintended_elements", "Is it free of drawn checkerboards, square backdrops and frames or plates that the family's form does not call for?"),
     ("period_and_theme_fit", "Does it fit the period and the theme of the feature?"),
 ];

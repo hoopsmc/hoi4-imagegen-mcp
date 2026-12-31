@@ -256,6 +256,7 @@ impl Engine {
         Ok(json!({
             "target": artifact.id,
             "family": artifact.family,
+            "about": artifact.family.kind(),
             "sha256": sha,
             "verdict": p.verdict,
             "approval_id": approval_id,

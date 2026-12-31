@@ -144,6 +144,8 @@ impl Engine {
         let describe = |prof: &imagegen_core::profile::Profile, full: bool| -> Value {
             let entries = imagegen_core::measurement::entries_of(prof.family);
             let mut v = json!({
+                // what the thing is, ahead of every measurement (the key also sorts first)
+                "about": prof.family.kind(),
                 "family": prof.family,
                 "group": prof.family.group(),
                 "tool": prof.family.group().tool_name(),
