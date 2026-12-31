@@ -33,20 +33,24 @@ fn each_reviewed_family_prompt_states_its_vanilla_form() {
     let h = openai_harness();
     let cases: [(&str, &[&str], &[&str]); 11] = [
         ("mio_department", &["department icon form: ONE piece of equipment", "never grey, metallic"], &["Simple flat shading only"]),
-        ("mio_policy", &["policy icon form: one object", "view into the distance"], &["One centred subject"]),
-        ("bop_side", &["balance of power side form: one person", "head-and-shoulders portrait"], &["One centred subject"]),
-        ("state_modifier", &["state modifier icon form: one bold, simple object", "no small details"], &["One centred subject"]),
+        ("mio_policy", &["policy icon form: one object", "view into the distance"], &["One centred symbol or object"]),
+        ("bop_side", &["balance of power side form: one person", "head-and-shoulders portrait"], &["One centred symbol or object"]),
+        ("state_modifier", &["state modifier icon form: one bold, simple object", "no small details"], &["One centred symbol or object"]),
         (
             "agency_upgrade",
             &["intelligence agency upgrade form: a round painted vignette", "no ring, rim, frame or border around the disc"],
-            &["One centred subject", "dark circular frame"],
+            &["One centred symbol or object", "dark circular frame"],
         ),
         (
             "building",
             &["landmark building form: one real-world landmark", "no ground, rock or hill", "Frame 2", "orange flame", "diorama base"],
             &["the tool adds the second frame (its highlight"],
         ),
-        ("commander_trait", &["unit leader trait form: a small military medal", "monochrome metal", "natural colours"], &["One centred subject"]),
+        (
+            "commander_trait",
+            &["unit leader trait form: a small military medal", "monochrome metal", "natural colours"],
+            &["One centred symbol or object"],
+        ),
         ("division_emblem", &["division template symbol form", "solid black silhouette"], &[]),
         ("mio_trait", &["trait icon form: one small, simple glyph", "round badge, disc or plate behind the object"], &["small round coloured badge"]),
         (
@@ -57,7 +61,7 @@ fn each_reviewed_family_prompt_states_its_vanilla_form() {
                 "This family has only this form",
                 "isolated object on a blank background",
             ],
-            &["One centred subject"],
+            &["One centred symbol or object"],
         ),
         (
             "operation_picture",

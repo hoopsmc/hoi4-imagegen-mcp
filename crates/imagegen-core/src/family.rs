@@ -3,8 +3,10 @@
 //! validation (see `builtin.rs` and `profile.rs`). A family is fixed from the plan onward, so an asset made as
 //! one family can never be validated, reviewed or installed as another.
 
+use std::collections::BTreeMap;
 use std::fmt;
 use std::str::FromStr;
+use std::sync::OnceLock;
 
 use schemars::JsonSchema;
 use serde::{Deserialize, Serialize};
@@ -232,6 +234,34 @@ impl FromStr for Family {
     }
 }
 
+/// What a family's art is and what it never is (`data/family-kinds.toml`). Measured shares say how the art varies,
+/// not what the thing is, so these two sentences come before any measurement wherever a family is described.
+#[derive(Debug, Clone, Default, PartialEq, Eq, Serialize, Deserialize)]
+pub struct FamilyKind {
+    /// What it is, without the final full stop.
+    pub is: String,
+    /// What it never is, without the final full stop.
+    pub never: String,
+}
+
+fn kinds() -> &'static BTreeMap<String, FamilyKind> {
+    static KINDS: OnceLock<BTreeMap<String, FamilyKind>> = OnceLock::new();
+    KINDS.get_or_init(|| toml::from_str(include_str!("../data/family-kinds.toml")).expect("data/family-kinds.toml is well formed"))
+}
+
+impl Family {
+    /// The family's two sentences.
+    pub fn kind(self) -> FamilyKind {
+        kinds().get(self.as_str()).cloned().unwrap_or_default()
+    }
+
+    /// The two sentences as the lines a prompt or a text listing carries.
+    pub fn kind_lines(self) -> String {
+        let k = self.kind();
+        format!("What it is: {}.\nNever: {}.\n", k.is, k.never)
+    }
+}
+
 /// Whether agents may produce the family with a provider.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, JsonSchema)]
 #[serde(rename_all = "snake_case")]
@@ -261,6 +291,44 @@ mod tests {
         }
         assert!("nope".parse::<Family>().is_err());
         assert!("focus_icon".parse::<Family>().is_err(), "the 0.1 category ids are gone");
+    }
+
+    #[test]
+    fn every_family_says_what_it_is_and_what_it_never_is() {
+        let words = |s: &str| -> std::collections::BTreeSet<String> {
+            s.split(|c: char| !c.is_alphanumeric()).filter(|w| !w.is_empty()).map(str::to_ascii_lowercase).collect()
+        };
+        let mut wrong = Vec::new();
+        for f in Family::ALL.iter().copied() {
+            let mut name = words(&format!("{} {}", f.as_str(), f.label()));
+            name.extend(words("a an the is of it one"));
+            let k = f.kind();
+            for (field, sentence) in [("is", &k.is), ("never", &k.never)] {
+                // an empty sentence has no words, so it fails here as well
+                if words(sentence).is_subset(&name) {
+                    wrong.push(format!("{f}.{field}"));
+                }
+            }
+        }
+        assert!(wrong.is_empty(), "missing, empty or only the family name in data/family-kinds.toml: {}", wrong.join(", "));
+        for id in kinds().keys() {
+            assert!(id.parse::<Family>().is_ok(), "data/family-kinds.toml names no family '{id}'");
+        }
+    }
+
+    #[test]
+    fn the_docs_carry_the_sentences() {
+        let reference = include_str!("../../../docs/reference.md");
+        let catalogue = include_str!("../../../docs/families.md");
+        for f in Family::ALL.iter().copied() {
+            let k = f.kind();
+            for sentence in [&k.is, &k.never].into_iter().filter(|s| !s.is_empty()) {
+                assert!(reference.contains(sentence.as_str()), "docs/reference.md is behind for {f}: run scripts/family_kinds.py");
+                if catalogue.contains(&format!("\n### {f}\n")) {
+                    assert!(catalogue.contains(sentence.as_str()), "docs/families.md is behind for {f}: run scripts/family_kinds.py");
+                }
+            }
+        }
     }
 
     #[test]

@@ -1,0 +1,231 @@
+# What each family's art is, and what it never is: one sentence each, without the final full stop.
+# The only place for these sentences. The tool puts them before any measurement in every family description and
+# prompt. After a change run scripts/family_kinds.py, which copies them into the docs.
+
+[focus]
+is = "a free-shaped emblem built from a few symbols, such as a wreath, flags, a crown, a map, a portrait or an object, often on a round plaque or medallion, with a varied outline"
+never = "a full landscape or scene painted inside a round rim"
+
+[idea_spirit]
+is = "a bold free-standing emblem of one symbol or a tight group, such as a fist, a flag, a shield, an animal, a portrait or an object"
+never = "a painted everyday scene with a room or a street behind it"
+
+[idea_concern]
+is = "the logo of one company: letters, a monogram, an animal or one simple symbol, sometimes on a badge or flag, in a few flat colours or one metal, readable at 64 pixels"
+never = "a scene, a building, a machine in a landscape or a painted medallion"
+
+[officer_corps_spirit]
+is = "one free-standing military symbol or object, now and then two small figures, in crisp muted metal, sepia or blue"
+never = "a scene of soldiers around a campfire, on horseback or in snow"
+
+[decision]
+is = "a tiny free-standing symbol or object, mostly khaki and sepia and nearly monochrome, while flags and party marks keep their colours"
+never = "a framed tile, a scene or a detailed painting"
+
+[decision_category_icon]
+is = "a flat light symbol overlapping a small coloured disc with a dark riveted rim"
+never = "a painted still life inside a ring"
+
+[state_modifier]
+is = "a tiny free-standing symbol or object, such as a flag, a crest, a fire, a building or a tool, with strong accent colours"
+never = "a framed tile or a wide landscape"
+
+[special_project_icon]
+is = "a thin pale blueprint line drawing of one machine or structure in side or plan view"
+never = "a shaded painting, a coloured picture or a picture of people"
+
+[raid]
+is = "one small, simple pictogram of the target or the means of a raid as a single clear shape, which the tool turns gold"
+never = "a crumbled shape of many pieces or a second colour"
+
+[mio_department]
+is = "one military vehicle, aircraft, ship or piece of field equipment as a bold interface icon tinted one strong colour, often with a wrench, arrow, shield or crosshair"
+never = "factory machinery, a drawing of the equipment or a single dull olive for everything"
+
+[mio_trait]
+is = "a very small, simple symbol or single object in clear shapes and often bright colour, readable at a glance"
+never = "a detailed miniature machine or workshop"
+
+[mio_policy]
+is = "one object or a small pairing, such as rifles, a contract or a flask with a gear, free-standing and crisp with bright accent colours"
+never = "a group of workers or a story scene"
+
+[bop_side]
+is = "a free-standing leader head or bust, or one political emblem, in silver or muted colour"
+never = "a framed picture or a scene with a background"
+
+[medal]
+is = "a tiny medal, cross or star, usually under a short striped ribbon, in metal and enamel colours"
+never = "a large detailed jewel or a framed icon"
+
+[agency_upgrade]
+is = "a round soft-edged vignette without a rim, showing a painted spy object or person in muted colours, cropped close"
+never = "a flat symbol, a metal rim or lettering"
+
+[operation_icon]
+is = "a tinted close-up of hands, people, a place or an object that fills a square picture"
+never = "a flat symbol or a free-standing cut-out"
+
+[commander_trait]
+is = "a tiny service medal: a gold bar, a striped ribbon or shield and one silver or gold symbol below it, often wreathed"
+never = "a scene, lettering or a portrait"
+
+[personal_trait]
+is = "mostly a small gold-rimmed coloured shield bearing one silver symbol, in a few cases a bare silver-white symbol"
+never = "a multicoloured painted object with fine detail"
+
+[doctrine]
+is = "a flat pictogram of ships, planes or soldiers in blue, teal or dark shapes with orange arrows or blasts and no frame"
+never = "a painted object, a medallion or a realistic scene"
+
+[game_rule_icon]
+is = "one grey, softly lit object that stands for a game setting, usually on a small dark olive-brown disc"
+never = "a scene or a many-coloured picture"
+
+[ideology_icon]
+is = "one ornate emblem that stands for a whole ideology, in aged gold, bronze and enamel"
+never = "a portrait of a leader or a scene"
+
+[texticon]
+is = "one tiny glyph that sits inside a line of text, a single object or sign in two or three flat colours"
+never = "a detailed picture or a scene"
+
+[equipment_module_icon]
+is = "one part of a vehicle, ship or plane, such as a cannon, an engine or a radio set, as a small grey metal render that the tool tints steel blue"
+never = "a whole vehicle, a crew or a scene"
+
+[report_event]
+is = "a period photograph in sepia or black and white, now and then a printed poster, a map or a portrait"
+never = "a pen drawing, a hatched picture or an engraving"
+
+[news_event]
+is = "a wide black-and-white historical photograph of people, troops, ships, places or ceremonies, edge to edge"
+never = "a colour picture, a framed picture or an obvious drawing"
+
+[decision_category_picture]
+is = "a monochrome period photograph or a shaded map of the region the decisions are about, now and then a single emblem or stamp"
+never = "a bright painted scene or a loose object on transparency"
+
+[operation_picture]
+is = "a monochrome period photograph of people, aircraft, places, maps or newspapers"
+never = "a colour picture or a clean drawn illustration"
+
+[technology]
+is = "a painted side view of one piece of equipment in muted military colours, free on transparency"
+never = "a three-quarter view, a scene or a framed picture"
+
+[achievement]
+is = "one bold, often witty emblem or object, sometimes with a wreath, in saturated accents"
+never = "a painted landscape or an event scene in miniature"
+
+[loading_screen]
+is = "one wide atmospheric painting of the period that fills the whole screen, with a clear light and a clear subject"
+never = "a small emblem on an empty background or a picture with a logo or lettering"
+
+[equipment_archetype]
+is = "one piece of equipment as a flat copper-brown silhouette seen from the side"
+never = "a multicoloured painting or a scene"
+
+[tank_blueprint]
+is = "a technical line drawing of one whole armoured vehicle seen exactly from the side"
+never = "a shaded painting or a perspective view"
+
+[airframe_blueprint]
+is = "a technical line drawing of one whole aircraft seen exactly from the side"
+never = "a shaded painting or a perspective view"
+
+[ship_hull_topview]
+is = "one bare warship hull seen from straight above, the deck plan on which modules are placed"
+never = "a side view, a ship on water or a hull with its turrets already on it"
+
+[ship_module_piece]
+is = "one naval mount, such as a turret or a torpedo tube, seen from straight above"
+never = "a side view or a whole ship"
+
+[leader_portrait]
+is = "a painted head-and-shoulders portrait of one person in an upright rectangle, with a smooth lifelike face and a plain graded backdrop"
+never = "a scenic background or a line engraving"
+
+[commander_portrait]
+is = "a painted head-and-shoulders officer in uniform, usually capped, against a plain pale backdrop"
+never = "a scenic background, a full figure or a photograph"
+
+[operative_portrait]
+is = "a painted bust of a civilian agent, man or woman, often with glasses, a hat or smoke, on a dark charcoal backdrop"
+never = "a scenic background or a military uniform"
+
+[scientist_portrait]
+is = "a painted bust facing the viewer on a mottled pale blue backdrop, in civilian dress with at most one small prop"
+never = "a person bent over work with lowered eyes"
+
+[advisor_card]
+is = "a close, brightly lit head-and-shoulders portrait of one person against a plain pale backdrop, shown on a card"
+never = "a waist-up figure posing with hands or props"
+
+[ace_portrait]
+is = "the head and shoulders of one pilot in a helmet or cap, cut out tight with nothing behind"
+never = "a whole aircraft, a sky or a full figure"
+
+[flag]
+is = "a flat rectangular flag with stripes, crosses or one central device in few solid colours, edge to edge"
+never = "a flag with a decorative border, mottled shading or painterly texture"
+
+[counter_large]
+is = "one unit seen from the side as a single bold silhouette, which the tool makes into the green and grey frames of the battalion icon"
+never = "a painted or multicoloured picture"
+
+[counter_small]
+is = "one unit seen from the side as a plain silhouette, which the tool makes into the tiny grey frames of the map counter"
+never = "a coloured picture, fine shading or a scene"
+
+[division_emblem]
+is = "one flat embossed silhouette of an animal, a weapon, a sign or letters in grey-green, free on transparency"
+never = "a second colour, a frame or painted detail"
+
+[building]
+is = "one single landmark or facility as a tiny muted miniature standing on nothing, intact and in ruins, with a flat orange pictogram for the small strip"
+never = "a landscape or a framed icon"
+
+[faction_logo]
+is = "a political emblem, such as a flag disc, a coat of arms or a symbol badge, round or free-shaped, in clear strong colours"
+never = "a scene, a portrait or a loose object"
+
+[agency_logo]
+is = "a flat or lightly raised insignia, round or free-shaped, with a national or animal symbol, often with lettering, in few strong colours"
+never = "a painted scene or a loose household object"
+
+[modifier_stat_icon]
+is = "a tiny flat pictogram in bright red, orange, blue or green, a silhouette often joined by an arrow, a crosshair or a clock"
+never = "a shaded grey metal object"
+
+[gui_texture]
+is = "flat interface material such as a button, a frame, a panel or a window background, plain or with a very faint war photograph fading into darkness"
+never = "lettering, a centred object or bright painted art"
+
+[super_event]
+is = "a large picture of one great turning point for the event window of a mod, a pattern that mods use and the game itself does not have"
+never = "a small emblem, an icon or a picture with drawn lettering"
+
+[model_reference]
+is = "one whole subject seen from the front in a neutral pose on a plain backdrop, the input picture of an image-to-3D tool"
+never = "game art, a scene or a cropped figure"
+
+[interface_skin]
+is = "one piece of the game's window skin, such as a plate, a button or a border, matching the rest of its set"
+never = "an icon, a picture or a piece with text on it"
+
+[anim_blend_glow]
+is = "a soft glow of light around an interface element, pulsing between two frames"
+never = "a solid object or a picture with a backdrop"
+
+[anim_blend_keyframes]
+is = "one centred object that changes in three key states which blend into each other"
+never = "a film of a moving scene"
+
+[anim_scroll]
+is = "a seamless pattern, such as stripes or chevrons, that runs across a bar"
+never = "a single object or a framed picture"
+
+[anim_spin]
+is = "one round object, such as a cog, a wheel or a propeller, seen straight on and turning"
+never = "a lopsided shape or a scene"

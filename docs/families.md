@@ -4,7 +4,7 @@
 
 Every example below was made by the tool itself on the [ChatGPT login](chatgpt-login.md) with version 0.3 or later: planned, generated, processed and validated by `hoi4-imagegen`, and passed by its check against the game's own art. Each is shown at its native size on a dark tile, enlarged by a whole number when small so the pixels stay crisp. Nothing is retouched. They are files the tool made, not in-game captures. The [big gallery](gallery/big/README.md) has many more per family beside vanilla references, and [`gallery/examples.json`](gallery/examples.json) lists the brief and build of each example here.
 
-<p align="center"><a href="gallery/contact-sheet.webp"><img src="gallery/contact-sheet.webp" alt="Current examples of the pictured families" width="100%"></a></p>
+<p align="center"><a href="gallery/contact-sheet.webp"><img src="gallery/contact-sheet.webp" alt="One current example of each still family" width="100%"></a></p>
 
 ## How to read an entry
 
@@ -104,6 +104,10 @@ Planned with `hoi4.image_icon`.
 
 ### agency_upgrade
 
+**What it is:** a round soft-edged vignette without a rim, showing a painted spy object or person in muted colours, cropped close.
+
+**Never:** a flat symbol, a metal rim or lettering.
+
 <img src="gallery/agency_upgrade.webp" alt="Example agency_upgrade asset made by hoi4-imagegen" width="204">
 
 **Vanilla form (since 0.3.2, colour since 0.3.8, tone since 0.4.0).** Measured on the 15 vanilla upgrades (`agency_cryptology_1`, `agency_invisible_ink`, `agency_portable_radios`): a round disc whose whole face is one simple painted close-up, a semi-realistic 1930s or 1940s illustration. The disc is 52 px across on the 68 px canvas with a one-pixel soft edge, and its edge is darkened to about half the inner value. There is no ring or frame. The colour is sober but not flat: mean saturation 0.248 and mean value 0.433, a wide tonal range (luminance spread 0.23, the 10th to 90th percentile 0.12 to 0.72) and clear accents, with 13 percent of the disc above saturation 0.5 (brass, steel blue, brick red, green) on dusty grey, slate or olive. Vanilla's discs are warm-neutral, like a print in a sepia-leaning tone (mean CIE b* 1.2 to 15.6, median 8.0, none blue), and each sits on one plain, soft backdrop whose tint changes from icon to icon: dusty mauve, khaki, olive, sage, chalkboard green, warm grey, now and then a pale grey-blue. Since 0.3.8 the tool brings a dull or flat picture up to vanilla's saturation and value. Since 0.4.0 the prompt asks for a plain backdrop in a tint that suits the subject instead of a cool steel-blue scene, and the tool warms a cool disc to at least b* 6.5, because the 0.3.8 upgrades all came out steel blue (b* -1.2 to 4.9).
@@ -131,6 +135,10 @@ common/intelligence_agency_upgrades/intelligence_agency_upgrades.txt:73 picture 
 </details>
 
 ### bop_side
+
+**What it is:** a free-standing leader head or bust, or one political emblem, in silver or muted colour.
+
+**Never:** a framed picture or a scene with a background.
 
 <img src="gallery/bop_side.webp" alt="Example bop_side asset made by hoi4-imagegen" width="144">
 
@@ -160,6 +168,10 @@ common/bop/DEN.txt:275 icon = GFX_bop_DEN_annexation_side, and :361 gfx = GFX_bo
 
 ### commander_trait
 
+**What it is:** a tiny service medal: a gold bar, a striped ribbon or shield and one silver or gold symbol below it, often wreathed.
+
+**Never:** a scene, lettering or a portrait.
+
 <img src="gallery/commander_trait.webp" alt="Example commander_trait asset made by hoi4-imagegen" width="92">
 
 **Vanilla form (since 0.3.2).** Measured on the 81 vanilla army and navy leader traits at 23x33 (`trait_panzer_leader`, `trait_desert_fox`, `trait_admiral_marksman`): a small medal seen straight on. A short striped ribbon under a thin gold bar sits on top, and below it the symbol hangs as grey steel or silver metal, often on a bronze wreath. The symbol is never painted in its own colours (median saturation 0.02). The operative traits, shield plaques without a ribbon, are left out of the references. The tank above predates this rule and is not the vanilla form.
@@ -188,6 +200,10 @@ common/unit_leader/*.txt: 189 of 196 leader traits have GFX_trait_<key>; traits 
 
 ### decision
 
+**What it is:** a tiny free-standing symbol or object, mostly khaki and sepia and nearly monochrome, while flags and party marks keep their colours.
+
+**Never:** a framed tile, a scene or a detailed painting.
+
 <img src="gallery/decision.webp" alt="Example decision asset made by hoi4-imagegen" width="132">
 
 | | |
@@ -215,6 +231,10 @@ common/decisions/ARG.txt:764 icon = oil -> interface/decisions.gfx:723 GFX_decis
 
 ### decision_category_icon
 
+**What it is:** a flat light symbol overlapping a small coloured disc with a dark riveted rim.
+
+**Never:** a painted still life inside a ring.
+
 | | |
 |---|---|
 | Group and tool | icon, `hoi4.image_icon` |
@@ -238,6 +258,10 @@ common/decisions/categories/00_decision_categories.txt:16 icon = generic_propaga
 </details>
 
 ### doctrine
+
+**What it is:** a flat pictogram of ships, planes or soldiers in blue, teal or dark shapes with orange arrows or blasts and no frame.
+
+**Never:** a painted object, a medallion or a realistic scene.
 
 <img src="gallery/doctrine.webp" alt="Example doctrine asset made by hoi4-imagegen" width="192">
 
@@ -267,6 +291,10 @@ common/doctrines/subdoctrines/land/combat_support_subdoctrines.txt:282 icon = GF
 
 ### equipment_module_icon
 
+**What it is:** one part of a vehicle, ship or plane, such as a cannon, an engine or a radio set, as a small grey metal render that the tool tints steel blue.
+
+**Never:** a whole vehicle, a crew or a scene.
+
 No gallery image yet: this family was added after the gallery was made, and its first example is still to come.
 
 **Vanilla form.** Measured on HOI4 1.20.1.0, all 331 module icons of `gfx/interface/equipmentdesigner/{tanks,planes}/modules` and `naval/modules/icons`: one military part (a gun, a turret, an engine, a radio set, an armour plate) as a cold steel-blue metal render that fills the canvas, median margins 7, 3, 0 and 0 px (left, top, right, bottom). An opaque pixel's colour is a fixed function of its luminance: blue minus red is about 44 through the middle tones (luminance 96 to 111 is RGB 83, 110, 128), and the luminance runs from 5 (5th percentile) through 94 (median) to 210 (95th percentile).
@@ -295,6 +323,10 @@ interface/equipmentdesignermoduleicons.gfx:6 naming rule "GFX_EMI_" MODULE_KEY, 
 
 ### focus
 
+**What it is:** a free-shaped emblem built from a few symbols, such as a wreath, flags, a crown, a map, a portrait or an object, often on a round plaque or medallion, with a varied outline.
+
+**Never:** a full landscape or scene painted inside a round rim.
+
 <img src="gallery/focus.webp" alt="Example focus asset made by hoi4-imagegen" width="200">
 
 | | |
@@ -322,6 +354,10 @@ common/national_focus/*.txt: all 3,007 icon values are full GFX_ names (interfac
 
 ### game_rule_icon
 
+**What it is:** one grey, softly lit object that stands for a game setting, usually on a small dark olive-brown disc.
+
+**Never:** a scene or a many-coloured picture.
+
 No gallery image yet: this family was added after the gallery was made, and its first example is still to come.
 
 **Vanilla form.** Measured on the 17 files of `gfx/game_rules` on HOI4 1.20.1.0: 16 are 29x30 and one is 32x32, transparent around a round dark olive disc that carries one grey metal object.
@@ -348,21 +384,18 @@ common/game_rules/00_game_rules.txt:305 icon = "GFX_coups" -> interface/game_rul
 
 ### idea_concern
 
+**What it is:** the logo of one company: letters, a monogram, an animal or one simple symbol, sometimes on a badge or flag, in a few flat colours or one metal, readable at 64 pixels.
+
+**Never:** a scene, a building, a machine in a landscape or a painted medallion.
+
 | | |
 |---|---|
 | Group and tool | icon, `hoi4.image_icon` |
 | Canvas and frames | 64x64, 1 frame; DDS |
-| Names the game looks up | the game builds the sprite name from a short key in script. The example installs `GFX_idea_ration_crisis`. |
-| Script | idea: picture = ration_crisis |
-| Installed files (example) | `gfx/interface/ideas/gallery/concerns/idea_ration_crisis.dds` |
+| Names the game looks up | the game builds the sprite name from a short key in script. |
+| Script | `idea: picture = <asset>` |
 | Processing | recipe `icon` v1: trim, fit to the canvas with the profile margin, grayscale where the family needs it. Ran: `defringe` (erosion 1) → `trim_to_subject` → `fit_subject` (height 64, margin 1, width 64) |
 | Checks | `size`, `alpha`, `opaque_canvas`, `fringe`, `margin`, `fill`, `checker`, `style`, `dds` |
-| Made | 2026-11-02 on `gpt-6-luna` (high reasoning effort), ChatGPT's current image model, quality medium, source 1254x1254 |
-| Image SHA-256 | `4b7e5819f5e67a4fac8b55c8682f4ea0ac98d3704c0deaa4bcef58c940f59391` |
-
-```sh
-hoi4-imagegen call hoi4.image_icon '{"family": "idea_concern", "feature_slug": "gallery", "asset": "ration_crisis", "brief": "An empty bread basket with a single cracked loaf and a ration card, a national hardship, painted in the dark, muted Hearts of Iron IV style", "approve": true, "made_by": "your name", "idempotency_key": "gallery-idea_concern-1"}'
-```
 
 <details><summary>Vanilla evidence for the name</summary>
 
@@ -371,6 +404,10 @@ common/ideas/CSA.txt:8 picture = generic_air_manufacturer_2 -> interface/ideas.g
 </details>
 
 ### idea_spirit
+
+**What it is:** a bold free-standing emblem of one symbol or a tight group, such as a fist, a flag, a shield, an animal, a portrait or an object.
+
+**Never:** a painted everyday scene with a room or a street behind it.
 
 | | |
 |---|---|
@@ -396,6 +433,10 @@ common/ideas/CSA.txt:8 picture = generic_air_manufacturer_2 -> interface/ideas.g
 </details>
 
 ### medal
+
+**What it is:** a tiny medal, cross or star, usually under a short striped ribbon, in metal and enamel colours.
+
+**Never:** a large detailed jewel or a framed icon.
 
 *No current image of this family passes the vanilla-match check yet, so the 0.2.x example was removed. One follows as the runs go on.*
 
@@ -425,6 +466,10 @@ common/unit_medals/00_default.txt:41 icon = "GFX_medal_icon_nor" with frame = 1;
 
 ### ideology_icon
 
+**What it is:** one ornate emblem that stands for a whole ideology, in aged gold, bronze and enamel.
+
+**Never:** a portrait of a leader or a scene.
+
 No gallery image yet: this family was added after the gallery was made, and its first example is still to come.
 
 **Vanilla form.** Measured on the 6 files of `gfx/interface/ideologies` on HOI4 1.20.1.0: 4 are 66x68, one is 66x66 and one is 68x64. Each is an ornate gold, bronze and enamel emblem with a wreath or rays on a transparent surround.
@@ -451,6 +496,10 @@ interface/countrypoliticsview.gfx:503 GFX_ideology_communism_group, :498 GFX_ide
 
 ### mio_department
 
+**What it is:** one military vehicle, aircraft, ship or piece of field equipment as a bold interface icon tinted one strong colour, often with a wrench, arrow, shield or crosshair.
+
+**Never:** factory machinery, a drawing of the equipment or a single dull olive for everything.
+
 **Vanilla form (since 0.3.2).** Measured on the 337 vanilla department icons (`generic_mio_department_icon_air_transport`, `generic_mio_department_icon_armored_car_conversion`): one piece of equipment as a bold, flat icon, tinted one saturated colour by its type (aircraft red or blue, land equipment olive green, ships steel blue), with a thin dark outline and often one small accent symbol such as circular arrows, a rising zigzag arrow, a wrench or gears. It covers 57 percent of the canvas, and 31 percent of its pixels are strongly coloured. Grey or metallic shading, scenes and blueprints are never part of it.
 
 | | |
@@ -476,6 +525,10 @@ common/military_industrial_organization/organizations/00_generic_organization.tx
 </details>
 
 ### mio_policy
+
+**What it is:** one object or a small pairing, such as rifles, a contract or a flask with a gear, free-standing and crisp with bright accent colours.
+
+**Never:** a group of workers or a story scene.
 
 <img src="gallery/mio_policy.webp" alt="Example mio_policy asset made by hoi4-imagegen" width="180">
 
@@ -505,6 +558,10 @@ common/military_industrial_organization/policies/_general_policies.txt:77 icon =
 
 ### mio_trait
 
+**What it is:** a very small, simple symbol or single object in clear shapes and often bright colour, readable at a glance.
+
+**Never:** a detailed miniature machine or workshop.
+
 <img src="gallery/mio_trait.webp" alt="Example mio_trait asset made by hoi4-imagegen" width="144">
 
 **Vanilla form (since 0.3.2, flat glyph since 0.3.4).** Measured on the 44 vanilla trait icons (`generic_mio_trait_icon_armor_value`, `generic_mio_trait_icon_detection`, `generic_mio_trait_icon_build_cost_ic`): one small, simple glyph of one object or symbol, often with a small accent sign such as a green plus or a red target ring. Inside the glyph the tones are light and flat: mean value 0.50 in the median file, 6 percent dark and 15 percent light pixels, about 14 colours for most of the glyph. Every file has a dark outline and a soft dark shadow, which is about half of the visible pixels, and about 29 percent of the canvas is covered. There is no badge or disc behind the object. The 0.3.2 gallery's traits had as few colours but were dark painted objects with little light area, so since 0.3.4 the rule asks for a flat, light glyph without texture or small parts. The colour count already matches vanilla, so no posterising step is added. The rule before 0.3.2 asked for a round badge, which vanilla does not use.
@@ -533,6 +590,10 @@ interface/military_industrial_organization/industrial_organization_policies_and_
 
 ### officer_corps_spirit
 
+**What it is:** one free-standing military symbol or object, now and then two small figures, in crisp muted metal, sepia or blue.
+
+**Never:** a scene of soldiers around a campfire, on horseback or in snow.
+
 | | |
 |---|---|
 | Group and tool | icon, `hoi4.image_icon` |
@@ -556,6 +617,10 @@ common/ideas/army_spirits.txt:4 bold_attack_spirit has no picture -> interface/o
 </details>
 
 ### operation_icon
+
+**What it is:** a tinted close-up of hands, people, a place or an object that fills a square picture.
+
+**Never:** a flat symbol or a free-standing cut-out.
 
 <img src="gallery/operation_icon.webp" alt="Example operation_icon asset made by hoi4-imagegen" width="170">
 
@@ -586,6 +651,10 @@ common/operations/00_operations.txt:1915 icon = GFX_operations_steal_blueprints 
 
 ### personal_trait
 
+**What it is:** mostly a small gold-rimmed coloured shield bearing one silver symbol, in a few cases a bare silver-white symbol.
+
+**Never:** a multicoloured painted object with fine detail.
+
 <img src="gallery/personal_trait.webp" alt="Example personal_trait asset made by hoi4-imagegen" width="92">
 
 | | |
@@ -611,6 +680,10 @@ common/unit_leader/*.txt: 189 of 196 leader traits have GFX_trait_<key>; traits 
 </details>
 
 ### raid
+
+**What it is:** one small, simple pictogram of the target or the means of a raid as a single clear shape, which the tool turns gold.
+
+**Never:** a crumbled shape of many pieces or a second colour.
 
 <img src="gallery/raid.webp" alt="Example raid asset made by hoi4-imagegen" width="128">
 
@@ -640,6 +713,10 @@ common/raids/_documentation.md:22 and :232 (automatic lookup GFX_raid_type_icon_
 
 ### special_project_icon
 
+**What it is:** a thin pale blueprint line drawing of one machine or structure in side or plan view.
+
+**Never:** a shaded painting, a coloured picture or a picture of people.
+
 <img src="gallery/special_project_icon.webp" alt="Example special_project_icon asset made by hoi4-imagegen" width="161">
 
 | | |
@@ -665,6 +742,10 @@ common/special_projects/projects/air_projects.txt:1071 icon = GFX_sp_air_axial_j
 </details>
 
 ### state_modifier
+
+**What it is:** a tiny free-standing symbol or object, such as a flag, a crest, a fire, a building or a tool, with strong accent colours.
+
+**Never:** a framed tile or a wide landscape.
 
 <img src="gallery/state_modifier.webp" alt="Example state_modifier asset made by hoi4-imagegen" width="128">
 
@@ -693,6 +774,10 @@ common/dynamic_modifiers/*.txt: 375 of 377 icon values are full GFX_ names (inte
 </details>
 
 ### texticon
+
+**What it is:** one tiny glyph that sits inside a line of text, a single object or sign in two or three flat colours.
+
+**Never:** a detailed picture or a scene.
 
 No gallery image yet: this family was added after the gallery was made, and its first example is still to come.
 
@@ -725,6 +810,10 @@ Planned with `hoi4.image_picture`.
 
 ### achievement
 
+**What it is:** one bold, often witty emblem or object, sometimes with a wreath, in saturated accents.
+
+**Never:** a painted landscape or an event scene in miniature.
+
 | | |
 |---|---|
 | Group and tool | picture, `hoi4.image_picture` |
@@ -748,6 +837,10 @@ gfx/achievements: 292 achievement keys have <key>.dds, <key>_grey.dds and (291) 
 </details>
 
 ### airframe_blueprint
+
+**What it is:** a technical line drawing of one whole aircraft seen exactly from the side.
+
+**Never:** a shaded painting or a perspective view.
 
 No gallery image yet: this family was added after the gallery was made, and its first example is still to come.
 
@@ -775,6 +868,10 @@ interface/equipmentdesigner/planes/plane_blueprints_generic.gui:6 equipment_desi
 
 ### decision_category_picture
 
+**What it is:** a monochrome period photograph or a shaded map of the region the decisions are about, now and then a single emblem or stamp.
+
+**Never:** a bright painted scene or a loose object on transparency.
+
 *No current image of this family passes the vanilla-match check yet, so the 0.2.x example was removed. One follows as the runs go on.*
 
 | | |
@@ -800,6 +897,10 @@ common/decisions/categories/CHI_decision_categories.txt:166 picture = generic_bo
 </details>
 
 ### equipment_archetype
+
+**What it is:** one piece of equipment as a flat copper-brown silhouette seen from the side.
+
+**Never:** a multicoloured painting or a scene.
 
 No gallery image yet: this family was added after the gallery was made, and its first example is still to come.
 
@@ -827,6 +928,10 @@ interface/Technologies.gfx:76 GFX_archetype_armored_car_equipment_medium -> gfx/
 
 ### loading_screen
 
+**What it is:** one wide atmospheric painting of the period that fills the whole screen, with a clear light and a clear subject.
+
+**Never:** a small emblem on an empty background or a picture with a logo or lettering.
+
 No gallery image yet: this family was added after the gallery was made, and its first example is still to come.
 
 **Vanilla form and size.** Measured on the 23 `load_*` textures of `gfx/loadingscreens` on HOI4 1.20.1.0: all are opaque 1920x1440 paintings, and their 192x144 twins are the 23 small pictures. Providers return at most about 1536 px on the long side, so the full size is reached by a 4:3 crop of the provider's picture and a Lanczos enlargement of at most 1.5 times, which adds no detail. A source below 1280x960 is refused with `GFX-UPSCALE-LIMIT` rather than stretched. A 1536x1024 source crops to 1365x1024 and is enlarged about 1.4 times. The install also registers the large file as `GFX_load_<name>`, which the game does not need.
@@ -852,6 +957,10 @@ common/frontend/backgrounds/base_backgrounds.txt:83 load_1 = {} and its header: 
 </details>
 
 ### news_event
+
+**What it is:** a wide black-and-white historical photograph of people, troops, ships, places or ceremonies, edge to edge.
+
+**Never:** a colour picture, a framed picture or an obvious drawing.
 
 <img src="gallery/news_event.webp" alt="Example news_event asset made by hoi4-imagegen" width="397">
 
@@ -879,6 +988,10 @@ events/*.txt: 830 of 833 picture values are full GFX_ names (interface/eventpict
 </details>
 
 ### operation_picture
+
+**What it is:** a monochrome period photograph of people, aircraft, places, maps or newspapers.
+
+**Never:** a colour picture or a clean drawn illustration.
 
 <img src="gallery/operation_picture.webp" alt="Example operation_picture asset made by hoi4-imagegen" width="210">
 
@@ -908,6 +1021,10 @@ common/operation_phases/lar_historical_operations.txt:47 picture = GFX_phase_bru
 
 ### report_event
 
+**What it is:** a period photograph in sepia or black and white, now and then a printed poster, a map or a portrait.
+
+**Never:** a pen drawing, a hatched picture or an engraving.
+
 | | |
 |---|---|
 | Group and tool | picture, `hoi4.image_picture` |
@@ -932,6 +1049,10 @@ events/*.txt: 830 of 833 picture values are full GFX_ names (interface/eventpict
 </details>
 
 ### ship_hull_topview
+
+**What it is:** one bare warship hull seen from straight above, the deck plan on which modules are placed.
+
+**Never:** a side view, a ship on water or a hull with its turrets already on it.
 
 No gallery image yet: this family was added after the gallery was made, and its first example is still to come.
 
@@ -958,6 +1079,10 @@ interface/equipmentdesigner/ships/ship_hull_light.gui:7 equipment_designer_ship_
 </details>
 
 ### ship_module_piece
+
+**What it is:** one naval mount, such as a turret or a torpedo tube, seen from straight above.
+
+**Never:** a side view or a whole ship.
 
 No gallery image yet: this family was added after the gallery was made, and its first example is still to come.
 
@@ -986,6 +1111,10 @@ interface/equipmentdesigner/ships/ship_hull_light.gui:41 spriteType = "GFX_SM_li
 </details>
 
 ### tank_blueprint
+
+**What it is:** a technical line drawing of one whole armoured vehicle seen exactly from the side.
+
+**Never:** a shaded painting or a perspective view.
 
 No gallery image yet: this family was added after the gallery was made, and its first example is still to come.
 
@@ -1016,6 +1145,10 @@ interface/equipmentdesigner/_documentation.info:7 window lookup order, and inter
 </details>
 
 ### technology
+
+**What it is:** a painted side view of one piece of equipment in muted military colours, free on transparency.
+
+**Never:** a three-quarter view, a scene or a framed picture.
 
 <img src="gallery/technology.webp" alt="Example technology asset made by hoi4-imagegen" width="292">
 
@@ -1052,6 +1185,10 @@ Planned with `hoi4.image_portrait`.
 
 ### ace_portrait
 
+**What it is:** the head and shoulders of one pilot in a helmet or cap, cut out tight with nothing behind.
+
+**Never:** a whole aircraft, a sky or a full figure.
+
 No gallery image yet: this family was added after the gallery was made, and its first example is still to come.
 
 **Vanilla form.** Measured on the 83 textures of `interface/aces.gfx` on HOI4 1.20.1.0: 80 are 42x46, 2 are 43x46 and 1 is 40x44, all with a transparent surround. Each is a small head-and-shoulders painting of one pilot in a flying helmet, goggles or a cap. The brief must describe an invented person.
@@ -1078,6 +1215,10 @@ interface/aces.gfx:1-10 (the file's own rules: a sprite that matches the ace's n
 
 ### advisor_card
 
+**What it is:** a close, brightly lit head-and-shoulders portrait of one person against a plain pale backdrop, shown on a card.
+
+**Never:** a waist-up figure posing with hands or props.
+
 <img src="gallery/advisor_card.webp" alt="Example advisor_card asset made by hoi4-imagegen" width="195">
 
 | | |
@@ -1103,6 +1244,10 @@ common/characters/*.txt: all 2,887 small values are full GFX_ names (interface/i
 </details>
 
 ### commander_portrait
+
+**What it is:** a painted head-and-shoulders officer in uniform, usually capped, against a plain pale backdrop.
+
+**Never:** a scenic background, a full figure or a photograph.
 
 <img src="gallery/commander_portrait.webp" alt="Example commander_portrait asset made by hoi4-imagegen" width="156">
 
@@ -1132,6 +1277,10 @@ common/characters/*.txt: 2,045 of 2,047 large values are full GFX_ names (interf
 
 ### leader_portrait
 
+**What it is:** a painted head-and-shoulders portrait of one person in an upright rectangle, with a smooth lifelike face and a plain graded backdrop.
+
+**Never:** a scenic background or a line engraving.
+
 <img src="gallery/leader_portrait.webp" alt="Example leader_portrait asset made by hoi4-imagegen" width="156">
 
 **Vanilla backdrop (since 0.3.4).** Leaders and commanders share one vanilla backdrop: a plain pale cream-grey studio background (about RGB 229, 226, 209 at the top, L*a*b* 89.8, -1.9, 8.5 in the top corners), darker toward the bottom (about 190, 186, 170 at the sides by the shoulders). 424 of the 447 decodable portraits outside the scientists folder use it. The rest are special portraits. The rule asks for this backdrop, and the `backdrop` check warns (`GFX-PORTRAIT-BACKDROP`) when the top corners are more than 15 away from it. The vanilla-match check compares the corners' lightness and yellow-blue tone with this family's own files.
@@ -1160,6 +1309,10 @@ common/characters/*.txt: 2,045 of 2,047 large values are full GFX_ names (interf
 
 ### operative_portrait
 
+**What it is:** a painted bust of a civilian agent, man or woman, often with glasses, a hat or smoke, on a dark charcoal backdrop.
+
+**Never:** a scenic background or a military uniform.
+
 <img src="gallery/operative_portrait.webp" alt="Example operative_portrait asset made by hoi4-imagegen" width="156">
 
 **Vanilla backdrop (since 0.3.4).** Vanilla's operative portraits are La Resistance's 163 `portrait_*_operative_*` files at 156x210 (`dlc/dlc028_la_resistance/gfx/leaders/<region>/`). All of them share one backdrop: a dark warm charcoal studio background (about RGB 34, 31, 24 in the top corners, L*a*b* 11.9, -0.1, 5.3) with a soft lighter spotlight behind the figure. The glow is centred behind the head and shoulders and is lightest beside the shoulders (about RGB 95, 92, 85 at two thirds of the height, 17.1 to 29.2 lighter in L* than the corners). The family's vanilla references and its vanilla-match check use these files and a mod's own operatives folder. The base game's grey `operative_unknown` silhouette is a placeholder and is not used. The rule asks for this backdrop. The `backdrop` check warns when the top corners are more than 15 away from it, or when the side band is less than 15 lighter than the corners, as on the gallery's two operatives (0.2 and 11.4): dark but evenly lit.
@@ -1187,6 +1340,10 @@ common/characters/*.txt: 2,045 of 2,047 large values are full GFX_ names (interf
 </details>
 
 ### scientist_portrait
+
+**What it is:** a painted bust facing the viewer on a mottled pale blue backdrop, in civilian dress with at most one small prop.
+
+**Never:** a person bent over work with lowered eyes.
 
 <img src="gallery/scientist_portrait.webp" alt="Example scientist_portrait asset made by hoi4-imagegen" width="156">
 
@@ -1220,6 +1377,10 @@ Planned with `hoi4.image_flag`.
 
 ### flag
 
+**What it is:** a flat rectangular flag with stripes, crosses or one central device in few solid colours, edge to edge.
+
+**Never:** a flag with a decorative border, mottled shading or painterly texture.
+
 <img src="gallery/flag.webp" alt="Example flag asset made by hoi4-imagegen" width="164">
 
 | | |
@@ -1250,6 +1411,10 @@ Planned with `hoi4.image_unit`.
 
 ### agency_logo
 
+**What it is:** a flat or lightly raised insignia, round or free-shaped, with a national or animal symbol, often with lettering, in few strong colours.
+
+**Never:** a painted scene or a loose household object.
+
 <img src="gallery/agency_logo.webp" alt="Example agency_logo asset made by hoi4-imagegen" width="234">
 
 | | |
@@ -1275,6 +1440,10 @@ common/intelligence_agencies/00_intelligence_agencies.txt:719 picture = GFX_inte
 </details>
 
 ### building
+
+**What it is:** one single landmark or facility as a tiny muted miniature standing on nothing, intact and in ruins, with a flat orange pictogram for the small strip.
+
+**Never:** a landscape or a framed icon.
 
 <img src="gallery/building.webp" alt="Example building asset made by hoi4-imagegen" width="256">
 
@@ -1307,6 +1476,10 @@ common/buildings/01_landmark_buildings.txt:134 special_icon = GFX_eiffel_tower_i
 
 ### counter_large
 
+**What it is:** one unit seen from the side as a single bold silhouette, which the tool makes into the green and grey frames of the battalion icon.
+
+**Never:** a painted or multicoloured picture.
+
 <img src="gallery/counter_large.webp" alt="Example counter_large asset made by hoi4-imagegen" width="304">
 
 | | |
@@ -1338,6 +1511,10 @@ interface/subuniticons.gfx:81 GFX_unit_engineer_icon_medium for sub-unit enginee
 </details>
 
 ### counter_small
+
+**What it is:** one unit seen from the side as a plain silhouette, which the tool makes into the tiny grey frames of the map counter.
+
+**Never:** a coloured picture, fine shading or a scene.
 
 <img src="gallery/counter_small.webp" alt="Example counter_small asset made by hoi4-imagegen" width="180">
 
@@ -1373,6 +1550,10 @@ interface/subuniticons.gfx:201 GFX_unit_infantry_icon_medium_white (noOfFrames =
 
 ### division_emblem
 
+**What it is:** one flat embossed silhouette of an animal, a weapon, a sign or letters in grey-green, free on transparency.
+
+**Never:** a second colour, a frame or painted detail.
+
 <img src="gallery/division_emblem.webp" alt="Example division_emblem asset made by hoi4-imagegen" width="152">
 
 **Vanilla form (since 0.3.2).** Measured on the 101 vanilla symbols (`custom_template_000` to `custom_template_121`): one plain heraldic or unit symbol, such as an animal head, a skull, a helmet, a star or wings, shown as an embossed grey-green metal sign that covers about 21 percent of the canvas. The model draws it as one black silhouette and the `division_symbol` recipe renders vanilla's material. The red symbol above was imported before the recipe existed and is not the vanilla form.
@@ -1405,6 +1586,10 @@ interface/subuniticons.gfx:318 GFX_div_templ_0_large to :418 GFX_div_templ_121_l
 
 ### faction_logo
 
+**What it is:** a political emblem, such as a flag disc, a coat of arms or a symbol badge, round or free-shaped, in clear strong colours.
+
+**Never:** a scene, a portrait or a loose object.
+
 <img src="gallery/faction_logo.webp" alt="Example faction_logo asset made by hoi4-imagegen" width="200">
 
 | | |
@@ -1435,6 +1620,10 @@ Planned with `hoi4.image_interface`.
 
 ### gui_texture
 
+**What it is:** flat interface material such as a button, a frame, a panel or a window background, plain or with a very faint war photograph fading into darkness.
+
+**Never:** lettering, a centred object or bright painted art.
+
 <img src="gallery/gui_texture.webp" alt="Example gui_texture asset made by hoi4-imagegen" width="300">
 
 **Vanilla form and references (since 0.3.2).** Vanilla GUI textures are flat interface material seen straight on: dark charcoal, gunmetal, olive green or worn leather with thin bevelled edges. Pass `texture_kind` (`button`, `frame`, `panel` or `background`) to add that kind's form to the prompt and to take vanilla references of that kind: buttons from `gfx/interface/button_*` and `gfx/interface/buttons/` (34 files), frames from `gfx/interface/*_frame*` without the multi-frame strips (empty-middle borders), panels from `gfx/interface/tiles/tiled_*` (48 stretchable plates) and backgrounds from the `gfx/interface/*_bg` files of at least 256 px a side (71 window backgrounds). Without a kind there is no automatic reference.
@@ -1463,6 +1652,10 @@ interface/*.gui name sprites in full
 
 ### modifier_stat_icon
 
+**What it is:** a tiny flat pictogram in bright red, orange, blue or green, a silhouette often joined by an arrow, a crosshair or a clock.
+
+**Never:** a shaded grey metal object.
+
 | | |
 |---|---|
 | Group and tool | interface, `hoi4.image_interface` |
@@ -1486,6 +1679,10 @@ interface/unitleaderwindow.gui:468 spriteType = "GFX_MODIFIER_SUPPLY_CONSUMPTION
 </details>
 
 ### super_event
+
+**What it is:** a large picture of one great turning point for the event window of a mod, a pattern that mods use and the game itself does not have.
+
+**Never:** a small emblem, an icon or a picture with drawn lettering.
 
 <img src="gallery/super_event.webp" alt="Example super_event asset made by hoi4-imagegen" width="457">
 
@@ -1512,6 +1709,10 @@ no vanilla super events; a mod's .gui names the sprite in full
 </details>
 
 ### interface_skin
+
+**What it is:** one piece of the game's window skin, such as a plate, a button or a border, matching the rest of its set.
+
+**Never:** an icon, a picture or a piece with text on it.
 
 No example image yet: the family is new in this release and its tests use drawn images.
 
@@ -1568,6 +1769,10 @@ interface/countrytechtreeview.gfx GFX_tiled_window (corneredTileSpriteType, bord
 
 ### model_reference
 
+**What it is:** one whole subject seen from the front in a neutral pose on a plain backdrop, the input picture of an image-to-3D tool.
+
+**Never:** game art, a scene or a cropped figure.
+
 Not game art: the input picture of an image-to-3D tool such as Tripo or Meshy, for the kit's `hoi4-3d-model-pipeline`.
 
 | | |
@@ -1603,6 +1808,10 @@ The examples were made on 2026-11-02 on the ChatGPT login (plan quota, no money)
 
 ### anim_blend_glow
 
+**What it is:** a soft glow of light around an interface element, pulsing between two frames.
+
+**Never:** a solid object or a picture with a backdrop.
+
 <img src="gallery/anim_blend_glow.gif" alt="Example anim_blend_glow made by hoi4-imagegen: a golden focus outline pulsing" width="282">
 
 | | |
@@ -1613,6 +1822,10 @@ The examples were made on 2026-11-02 on the ChatGPT login (plan quota, no money)
 | Installed (example) | `GFX_glow_focus_ready`, `gfx/interface/animated/animated/glows/glow_focus_ready.dds` (282x115) |
 
 ### anim_blend_keyframes
+
+**What it is:** one centred object that changes in three key states which blend into each other.
+
+**Never:** a film of a moving scene.
 
 <img src="gallery/anim_blend_keyframes.gif" alt="Example anim_blend_keyframes made by hoi4-imagegen: a brass signal lantern lighting up" width="282">
 
@@ -1625,6 +1838,10 @@ The examples were made on 2026-11-02 on the ChatGPT login (plan quota, no money)
 
 ### anim_scroll
 
+**What it is:** a seamless pattern, such as stripes or chevrons, that runs across a bar.
+
+**Never:** a single object or a framed picture.
+
 <img src="gallery/anim_scroll.gif" alt="Example anim_scroll made by hoi4-imagegen: olive and khaki chevrons scrolling right" width="216">
 
 | | |
@@ -1636,6 +1853,10 @@ The examples were made on 2026-11-02 on the ChatGPT login (plan quota, no money)
 | Vertical bars (since 0.4.0) | A mod can make the strip flow downward, with its own frame count and canvas, from its profile, for strips such as the 24-frame doctrine mastery bars (`mastery_progress_bar_strip_<air|inactive|land|navy|special_forces>`, 24 frames of 32x72, 24 fps). Set `canvas`, `frames` and `imagegen.animation.direction = "vertical"` for `anim_scroll` in `.hoi4-imagegen/config.toml` (see the reference). The picture is made seamless top to bottom and moves down by a 24th of its height (3 px) a frame. A profile applies to every `anim_scroll` of that project, so make the vertical bars in their own project folder when the mod also has horizontal research strips. |
 
 ### anim_spin
+
+**What it is:** one round object, such as a cog, a wheel or a propeller, seen straight on and turning.
+
+**Never:** a lopsided shape or a scene.
 
 <img src="gallery/anim_spin.gif" alt="Example anim_spin made by hoi4-imagegen: a steel cog with a red star hub turning" width="256">
 

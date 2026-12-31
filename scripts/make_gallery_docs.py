@@ -415,6 +415,9 @@ def docs():
     path = os.path.join(ROOT, "docs", "families.md")
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(out) + "\n")
+    import family_kinds
+
+    family_kinds.main()
     print("wrote", path, len(order), "families")
 
 

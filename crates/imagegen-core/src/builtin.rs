@@ -82,8 +82,8 @@ macro_rules! colour_by_subject_rule {
 
 const ICON_RULES: &[&str] = &[
     "When the brief is a variant of an existing emblem or icon (another ideology, route or cosmetic tag of the same country), design it for how that country would present itself under that government or path, true to its culture and history. That is often a new picture and sometimes one small fitting change. Never apply one mechanical rule that gives every variant the base design with a tint, frame, badge, crown or other mark added.",
-    "One centred subject with a strong, simple silhouette that stays readable at {w}x{h} pixels.",
-    "Painterly, slightly aged texture in the style of Hearts of Iron IV interface art, with readable contrast.",
+    "One centred symbol or object, or a tight group that reads as one, with a strong, simple silhouette that stays readable at {w}x{h} pixels. Never a scene: no ground, room or background story.",
+    "Slightly aged texture in the style of Hearts of Iron IV interface art, with readable contrast.",
     "Real transparent background: no backdrop, no frame, no border, no plate behind the subject.",
     colour_by_subject_rule!(),
     "Leave a small empty margin around the subject.",
@@ -114,32 +114,40 @@ const FOCUS_RULES: &[&str] = &[
     "The Hearts of Iron IV national focus icon form: one emblem in aged painterly metal and enamel. Vanilla focus icons do not share one frame. Most (about seven in ten) set the subject on a round plaque or medallion, often with a laurel wreath, ribbons or crossed swords around it. Others use a diamond, square or rectangular plaque (about one in ten), a heraldic shield (about one in fifteen), or no frame at all, a free-standing subject such as a star, a crown, a document, a building or an aircraft (about one in eight). Pick the form, frame colour and composition that suit this brief instead of defaulting to a round plaque.",
     "Flags and ribbons use invented colours, never a real country's flag, unless the brief names that country.",
     "The subject is large: it fills most of the emblem and may overlap its frame, never a small figure inside a wide empty plaque.",
-    "A strong central symbol that supports the focus's story, readable contrast at {w}x{h} pixels.",
+    "One tight emblem of a few symbols that stand for the focus, never a painted scene of what happens, readable contrast at {w}x{h} pixels.",
     "Real transparent background around the emblem: no backdrop behind it.",
     colour_by_subject_rule!(),
     "Leave a small empty margin around the emblem.",
 ];
-/// National spirits may be emblems, figures, objects or small scenes, so the form stays open and only readability at
-/// the native size is required.
+/// National spirits are emblems: one symbol or a tight group (a figure or portrait included), never a painted scene.
 const IDEA_SPIRIT_RULES: &[&str] = &[
-    "One centred subject, an emblem, a figure, an object or a small scene, readable at {w}x{h} pixels: a few large, clear shapes with readable contrast and no fine detail that disappears at that size.",
-    "Painterly, slightly aged texture in the style of Hearts of Iron IV interface art.",
+    "One centred emblem, one symbol or a tight group (a fist, a flag, a shield, an animal, a portrait or an object), readable at {w}x{h} pixels: a few large, clear shapes with readable contrast and no fine detail that disappears at that size. Never a scene with a room, a street or a landscape behind it.",
+    "Slightly aged texture in the style of Hearts of Iron IV interface art.",
     "Real transparent background: no backdrop, no frame, no border, no plate behind the subject.",
     colour_by_subject_rule!(),
     "Leave a small empty margin around the subject.",
 ];
 const CONCERN_RULES: &[&str] = &[
-    "The Hearts of Iron IV industrial concern form: a company badge or logo emblem, such as a shield, roundel or winged badge with the company's symbol.",
-    "The symbol is large: it fills most of the badge's face, never a small mark inside a wide empty badge.",
-    "Clean painted enamel and metal, readable at {w}x{h} pixels.",
-    "The badge's colours come from the company's field, so concerns differ from one another: navy and sea blue for shipyards, sky blue and silver for aircraft, olive and steel grey for tanks and arms, red and black for chemicals and explosives, gold and brown for mining and industry, green only for farming and forestry.",
-    "Real transparent background outside the badge.",
-    "Leave a small empty margin around the badge.",
+    "The Hearts of Iron IV industrial concern form: a company logo, built from letters, a monogram, an animal or one simple symbol or vehicle, free-shaped or on a badge or flag.",
+    "The logo is large: it fills most of the canvas, never a small mark inside a wide empty badge.",
+    "A few flat colours or one metal, with clean edges and no painted picture inside it, readable at {w}x{h} pixels.",
+    "The logo's colours come from the company's field, so concerns differ from one another: navy and sea blue for shipyards, sky blue and silver for aircraft, olive and steel grey for tanks and arms, red and black for chemicals and explosives, gold and brown for mining and industry, green only for farming and forestry.",
+    "Real transparent background around the logo.",
+    "Leave a small empty margin around the logo.",
+];
+/// Concern negatives. Letters are part of a company logo, so only captions and other text are refused.
+const CONCERN_NEGATIVE: &[&str] = &[
+    "captions, slogans or numbers",
+    "watermark or signature",
+    "a drawn checkerboard pattern",
+    "a square backdrop behind the logo",
+    "a scene, building, factory or landscape",
+    "a painted medallion with a picture inside it",
 ];
 const CATEGORY_ICON_RULES: &[&str] = &[
     "The Hearts of Iron IV decision category icon form: one symbol on a small round disc with a dark riveted metal rim. The disc face varies between steel blue, dark red, tan and dark grey, so pick the one that suits the brief.",
     "The symbol is large: it fills most of the disc and may overlap the rim, never a small mark inside a wide empty disc.",
-    "Painted, slightly aged, readable at {w}x{h} pixels.",
+    "One flat, light symbol with a slightly aged finish, never a painted still life or scene, readable at {w}x{h} pixels.",
     "Real transparent background outside the disc.",
     "Leave a small empty margin around the disc.",
 ];
@@ -377,13 +385,19 @@ const ICON_NEGATIVE: &[&str] = &["text", "letters or numbers", "watermark or sig
 const PICTURE_RULES: &[&str] =
     &["A complete scene that fills the whole frame, composed for a {w}x{h} crop.", "Period illustration look, painterly, with natural film grain."];
 const REPORT_RULES: &[&str] = &[
-    "A documentary-style scene that fills the whole frame, composed for a {w}x{h} crop.",
+    "One period photograph in black and white that fills the whole frame, composed for a {w}x{h} crop: what a real camera saw, never a drawing, a painting, pen hatching or an engraving. Only when the brief asks for a printed poster or a map is it one of those.",
     "The report-card treatment (sepia, grain, tilt, shadow) is applied afterwards by the tool, so do not draw a border, a shadow or a tilt.",
+];
+const REPORT_NEGATIVE: &[&str] =
+    &["text, captions or headlines", "watermark or signature", "a frame or border", "a pen, hatched or engraved illustration"];
+/// Vanilla decision category pictures (gfx/interface/decisions, 114x101): monochrome photographs and shaded maps.
+const CATEGORY_PICTURE_RULES: &[&str] = &[
+    "One monochrome sepia picture that fills the whole frame, composed for a {w}x{h} crop: a period photograph, or a flat map with the region in a darker tone, as the brief asks. Not a painting and not in colour.",
 ];
 const ACHIEVEMENT_RULES: &[&str] = &[
     "One original subject, centred, compact and readable at {w}x{h} pixels, with strong contrast and a simple silhouette.",
     "Real transparent background: no achievement frame, no square background, no red cross, no plate behind the subject.",
-    "Painterly, slightly aged texture in the style of Hearts of Iron IV interface art.",
+    "A bold emblem or object with clear shapes and saturated accents, in the slightly aged style of Hearts of Iron IV interface art, never a painted landscape or event scene.",
 ];
 const ACHIEVEMENT_NEGATIVE: &[&str] =
     &["text", "letters or numbers", "watermark or signature", "a drawn checkerboard pattern", "a frame or border", "a red cross"];
@@ -796,8 +810,8 @@ fn rows() -> Vec<Row> {
         Row {
             margin: 3,
             rules: CONCERN_RULES,
-            negative: FORM_NEGATIVE,
-            note: "Industrial concerns and manufacturers are 64x64 (about 80 percent of their ideas); the dominant size of the shared idea folder is the spirit size, which is why this row is a documented exception in the drift test. The badge spans 58 of 64 px in the median of 505 vanilla files, so the fit margin is 3 px.",
+            negative: CONCERN_NEGATIVE,
+            note: "Industrial concerns and manufacturers are 64x64 (about 80 percent of their ideas); the dominant size of the shared idea folder is the spirit size, which is why this row is a documented exception in the drift test. The logo spans 58 of 64 px in the median of 505 vanilla files, so the fit margin is 3 px.",
             ..base(IdeaConcern, [64, 64], &[[64, 64]], "gfx/interface/ideas/{feature_slug}/concerns", "idea_", "interface/{feature_slug}_ideas.gfx")
         },
         Row {
@@ -951,6 +965,7 @@ fn rows() -> Vec<Row> {
         Row {
             accepted: &[[210, 176], [209, 176]],
             rules: REPORT_RULES,
+            negative: REPORT_NEGATIVE,
             checks: CARD_CHECKS,
             note: "Vanilla report cards have transparent corners and a soft shadow (532 of 600 use one of four alpha masks). The model draws an opaque picture; the report_card step (tone, grain, tilt, shadow) always turns it into a card with transparent corners, so the installed art has card alpha and is checked for transparent corners, never for opacity.",
             ..base(ReportEvent, [210, 176], &[[210, 176], [209, 176]], "gfx/event_pictures/{feature_slug}", "report_event_", "interface/{feature_slug}_eventpictures.gfx")
@@ -963,6 +978,7 @@ fn rows() -> Vec<Row> {
         },
         Row {
             note: "Two vanilla animated strips use noOfFrames = 21 and are not generated here. A category's picture = x resolves to GFX_decision_cat_picture_x (106 of the 130 vanilla pictures use that name), so the sprite carries that prefix and script may write the short key.",
+            rules: CATEGORY_PICTURE_RULES,
             ..base(DecisionCategoryPicture, [114, 101], &[[114, 101]], "gfx/interface/decisions/{feature_slug}/category_pictures", "decision_cat_picture_", "interface/{feature_slug}_decisions.gfx")
         },
         Row {
@@ -1372,10 +1388,9 @@ mod tests {
             assert!(r.contains(own), "{f}: {r}");
             assert!(set[&f].imagegen.checks.iter().any(|c| c == "backdrop"), "{f}");
         }
-        // idea spirits may be scenes or emblems: the rule allows both and asks only for readability
+        // idea spirits are emblems that read at their size, never scenes
         let r = set[&Family::IdeaSpirit].imagegen.prompt.rules.join(" ");
-        assert!(r.contains("or a small scene") && r.contains("readable at {w}x{h} pixels"), "{r}");
-        assert!(!r.contains("never a scene"));
+        assert!(r.contains("Never a scene") && r.contains("readable at {w}x{h} pixels"), "{r}");
         let focus = set[&Family::Focus].imagegen.prompt.rules.join(" ");
         assert!(focus.contains("invented colours, never a real country's flag, unless the brief names that country"));
         assert!(focus.contains("Colour follows what the icon shows, not the country"), "{focus}");
@@ -1755,7 +1770,7 @@ mod tests {
                 assert!(rules.contains(m), "{f}: {m} missing from {rules}");
             }
             // the old rules asked for a loose subject with no frame, which is not these families' form
-            assert!(!rules.contains("One centred subject"), "{f}");
+            assert!(!rules.contains("One centred symbol or object"), "{f}");
         }
         let neg = |f: Family| set[&f].imagegen.prompt.negative.join("; ");
         assert!(!neg(Family::MioTrait).contains("a frame or border") && neg(Family::MioTrait).contains("round badge"));

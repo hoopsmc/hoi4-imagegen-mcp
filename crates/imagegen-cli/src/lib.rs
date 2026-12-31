@@ -917,6 +917,13 @@ fn plan_text(p: &Value) -> String {
 }
 
 /// `families` as text: the catalogue as a table, one family as its facts.
+/// The family's two sentences, ahead of its sizes.
+fn push_kind(t: &mut String, about: &Value) {
+    if let (Some(is), Some(never)) = (about["is"].as_str(), about["never"].as_str()) {
+        t.push_str(&format!("    What it is: {is}.\n    Never: {never}.\n"));
+    }
+}
+
 fn families_text(v: &Value) -> String {
     fn size(c: &Value) -> String {
         match (c[0].as_u64(), c[1].as_u64()) {
@@ -938,6 +945,7 @@ fn families_text(v: &Value) -> String {
                 f["container"].as_str().unwrap_or("?"),
                 f["tool"].as_str().unwrap_or("?"),
             ));
+            push_kind(&mut t, &f["about"]);
         }
         return t;
     }
@@ -948,6 +956,7 @@ fn families_text(v: &Value) -> String {
         f["group"].as_str().unwrap_or("?"),
         f["tool"].as_str().unwrap_or("?")
     ));
+    push_kind(&mut t, &f["about"]);
     t.push_str(&format!(
         "  canvas {}, {} frame(s), {} background, {} file\n",
         size(&f["canvas"]),

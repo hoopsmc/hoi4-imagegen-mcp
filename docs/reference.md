@@ -163,6 +163,72 @@ There are 57 families in seven groups. The group names the tool that plans them.
 | `hoi4.image_interface` | modifier_stat_icon, gui_texture, interface_skin, super_event, model_reference (the input picture of an image-to-3D tool, not game art: install refuses it) |
 | `hoi4.image_animation` | anim_blend_glow, anim_blend_keyframes, anim_scroll, anim_spin |
 
+### What each family is
+
+A measured share says how the game's art varies, not what the thing is. So each family has one sentence for what it is and one for what it never is. `hoi4.image_families`, `hoi4-imagegen families`, the review and every prompt give them before any measurement.
+
+<!-- family-kinds -->
+| Family | What it is | Never |
+|---|---|---|
+| `focus` | a free-shaped emblem built from a few symbols, such as a wreath, flags, a crown, a map, a portrait or an object, often on a round plaque or medallion, with a varied outline | a full landscape or scene painted inside a round rim |
+| `idea_spirit` | a bold free-standing emblem of one symbol or a tight group, such as a fist, a flag, a shield, an animal, a portrait or an object | a painted everyday scene with a room or a street behind it |
+| `idea_concern` | the logo of one company: letters, a monogram, an animal or one simple symbol, sometimes on a badge or flag, in a few flat colours or one metal, readable at 64 pixels | a scene, a building, a machine in a landscape or a painted medallion |
+| `officer_corps_spirit` | one free-standing military symbol or object, now and then two small figures, in crisp muted metal, sepia or blue | a scene of soldiers around a campfire, on horseback or in snow |
+| `decision` | a tiny free-standing symbol or object, mostly khaki and sepia and nearly monochrome, while flags and party marks keep their colours | a framed tile, a scene or a detailed painting |
+| `decision_category_icon` | a flat light symbol overlapping a small coloured disc with a dark riveted rim | a painted still life inside a ring |
+| `state_modifier` | a tiny free-standing symbol or object, such as a flag, a crest, a fire, a building or a tool, with strong accent colours | a framed tile or a wide landscape |
+| `special_project_icon` | a thin pale blueprint line drawing of one machine or structure in side or plan view | a shaded painting, a coloured picture or a picture of people |
+| `raid` | one small, simple pictogram of the target or the means of a raid as a single clear shape, which the tool turns gold | a crumbled shape of many pieces or a second colour |
+| `mio_department` | one military vehicle, aircraft, ship or piece of field equipment as a bold interface icon tinted one strong colour, often with a wrench, arrow, shield or crosshair | factory machinery, a drawing of the equipment or a single dull olive for everything |
+| `mio_trait` | a very small, simple symbol or single object in clear shapes and often bright colour, readable at a glance | a detailed miniature machine or workshop |
+| `mio_policy` | one object or a small pairing, such as rifles, a contract or a flask with a gear, free-standing and crisp with bright accent colours | a group of workers or a story scene |
+| `bop_side` | a free-standing leader head or bust, or one political emblem, in silver or muted colour | a framed picture or a scene with a background |
+| `medal` | a tiny medal, cross or star, usually under a short striped ribbon, in metal and enamel colours | a large detailed jewel or a framed icon |
+| `agency_upgrade` | a round soft-edged vignette without a rim, showing a painted spy object or person in muted colours, cropped close | a flat symbol, a metal rim or lettering |
+| `operation_icon` | a tinted close-up of hands, people, a place or an object that fills a square picture | a flat symbol or a free-standing cut-out |
+| `commander_trait` | a tiny service medal: a gold bar, a striped ribbon or shield and one silver or gold symbol below it, often wreathed | a scene, lettering or a portrait |
+| `personal_trait` | mostly a small gold-rimmed coloured shield bearing one silver symbol, in a few cases a bare silver-white symbol | a multicoloured painted object with fine detail |
+| `doctrine` | a flat pictogram of ships, planes or soldiers in blue, teal or dark shapes with orange arrows or blasts and no frame | a painted object, a medallion or a realistic scene |
+| `game_rule_icon` | one grey, softly lit object that stands for a game setting, usually on a small dark olive-brown disc | a scene or a many-coloured picture |
+| `ideology_icon` | one ornate emblem that stands for a whole ideology, in aged gold, bronze and enamel | a portrait of a leader or a scene |
+| `texticon` | one tiny glyph that sits inside a line of text, a single object or sign in two or three flat colours | a detailed picture or a scene |
+| `equipment_module_icon` | one part of a vehicle, ship or plane, such as a cannon, an engine or a radio set, as a small grey metal render that the tool tints steel blue | a whole vehicle, a crew or a scene |
+| `report_event` | a period photograph in sepia or black and white, now and then a printed poster, a map or a portrait | a pen drawing, a hatched picture or an engraving |
+| `news_event` | a wide black-and-white historical photograph of people, troops, ships, places or ceremonies, edge to edge | a colour picture, a framed picture or an obvious drawing |
+| `decision_category_picture` | a monochrome period photograph or a shaded map of the region the decisions are about, now and then a single emblem or stamp | a bright painted scene or a loose object on transparency |
+| `operation_picture` | a monochrome period photograph of people, aircraft, places, maps or newspapers | a colour picture or a clean drawn illustration |
+| `technology` | a painted side view of one piece of equipment in muted military colours, free on transparency | a three-quarter view, a scene or a framed picture |
+| `achievement` | one bold, often witty emblem or object, sometimes with a wreath, in saturated accents | a painted landscape or an event scene in miniature |
+| `loading_screen` | one wide atmospheric painting of the period that fills the whole screen, with a clear light and a clear subject | a small emblem on an empty background or a picture with a logo or lettering |
+| `equipment_archetype` | one piece of equipment as a flat copper-brown silhouette seen from the side | a multicoloured painting or a scene |
+| `tank_blueprint` | a technical line drawing of one whole armoured vehicle seen exactly from the side | a shaded painting or a perspective view |
+| `airframe_blueprint` | a technical line drawing of one whole aircraft seen exactly from the side | a shaded painting or a perspective view |
+| `ship_hull_topview` | one bare warship hull seen from straight above, the deck plan on which modules are placed | a side view, a ship on water or a hull with its turrets already on it |
+| `ship_module_piece` | one naval mount, such as a turret or a torpedo tube, seen from straight above | a side view or a whole ship |
+| `leader_portrait` | a painted head-and-shoulders portrait of one person in an upright rectangle, with a smooth lifelike face and a plain graded backdrop | a scenic background or a line engraving |
+| `commander_portrait` | a painted head-and-shoulders officer in uniform, usually capped, against a plain pale backdrop | a scenic background, a full figure or a photograph |
+| `operative_portrait` | a painted bust of a civilian agent, man or woman, often with glasses, a hat or smoke, on a dark charcoal backdrop | a scenic background or a military uniform |
+| `scientist_portrait` | a painted bust facing the viewer on a mottled pale blue backdrop, in civilian dress with at most one small prop | a person bent over work with lowered eyes |
+| `advisor_card` | a close, brightly lit head-and-shoulders portrait of one person against a plain pale backdrop, shown on a card | a waist-up figure posing with hands or props |
+| `ace_portrait` | the head and shoulders of one pilot in a helmet or cap, cut out tight with nothing behind | a whole aircraft, a sky or a full figure |
+| `flag` | a flat rectangular flag with stripes, crosses or one central device in few solid colours, edge to edge | a flag with a decorative border, mottled shading or painterly texture |
+| `counter_large` | one unit seen from the side as a single bold silhouette, which the tool makes into the green and grey frames of the battalion icon | a painted or multicoloured picture |
+| `counter_small` | one unit seen from the side as a plain silhouette, which the tool makes into the tiny grey frames of the map counter | a coloured picture, fine shading or a scene |
+| `division_emblem` | one flat embossed silhouette of an animal, a weapon, a sign or letters in grey-green, free on transparency | a second colour, a frame or painted detail |
+| `building` | one single landmark or facility as a tiny muted miniature standing on nothing, intact and in ruins, with a flat orange pictogram for the small strip | a landscape or a framed icon |
+| `faction_logo` | a political emblem, such as a flag disc, a coat of arms or a symbol badge, round or free-shaped, in clear strong colours | a scene, a portrait or a loose object |
+| `agency_logo` | a flat or lightly raised insignia, round or free-shaped, with a national or animal symbol, often with lettering, in few strong colours | a painted scene or a loose household object |
+| `modifier_stat_icon` | a tiny flat pictogram in bright red, orange, blue or green, a silhouette often joined by an arrow, a crosshair or a clock | a shaded grey metal object |
+| `gui_texture` | flat interface material such as a button, a frame, a panel or a window background, plain or with a very faint war photograph fading into darkness | lettering, a centred object or bright painted art |
+| `super_event` | a large picture of one great turning point for the event window of a mod, a pattern that mods use and the game itself does not have | a small emblem, an icon or a picture with drawn lettering |
+| `model_reference` | one whole subject seen from the front in a neutral pose on a plain backdrop, the input picture of an image-to-3D tool | game art, a scene or a cropped figure |
+| `interface_skin` | one piece of the game's window skin, such as a plate, a button or a border, matching the rest of its set | an icon, a picture or a piece with text on it |
+| `anim_blend_glow` | a soft glow of light around an interface element, pulsing between two frames | a solid object or a picture with a backdrop |
+| `anim_blend_keyframes` | one centred object that changes in three key states which blend into each other | a film of a moving scene |
+| `anim_scroll` | a seamless pattern, such as stripes or chevrons, that runs across a bar | a single object or a framed picture |
+| `anim_spin` | one round object, such as a cog, a wheel or a propeller, seen straight on and turning | a lopsided shape or a scene |
+<!-- /family-kinds -->
+
 ### Measured from the game
 
 Each measured family cites the game build used for its canvas, frames, accepted sizes and pixel class. The focus icon and the leader, operative and scientist portrait entries use 1.20.3.0. The data is in `crates/imagegen-core/data/vanilla-measurement.json`, made by `scripts/measure_families.py` (and `scripts/measure_animated.py` for the four animated families). A unit test fails when a family stops matching it. The full measurement (every texture of the surveyed folders, pixels sampled) was run again on 1.19.5.0 over 24,741 textures and 340 `.gfx` files, and every canvas, count, format and pixel statistic equals the 1.19.4.1 run, so no style threshold moved. The file records its inputs: the game version and Steam build id, the number of textures and `.gfx` files, a hash of the measured file list and the hashes of the game's own checksum manifest and launcher settings. `hoi4-imagegen calibrate` (a survey of file headers) gives the same answer. Examples: focus 100x88, idea_spirit 60x68, advisor_card 65x67, decision 33x32, report_event 210x176, news_event 397x153, flags 82x52, 41x26 and 10x7.
