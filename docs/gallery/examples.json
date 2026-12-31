@@ -1,9 +1,4 @@
 {
- "achievement": {
-  "asset": "armoured_breakthrough_gap",
-  "build": "0.4.0",
-  "brief": "A column of tanks bursts through a smoky gap in a hill line, infantry cheering and following behind, dust and sunlight."
- },
  "advisor_card": {
   "asset": "bishop_in_vestments",
   "build": "0.4.0",
@@ -30,9 +25,9 @@
   "brief": "A crenellated Turkish hilltop fortress with round towers and thick curtain walls above a rocky slope, dusty golden light, tense watchful mood."
  },
  "commander_portrait": {
-  "asset": "american_pacific_general",
+  "asset": "soviet_tank_commander",
   "build": "0.4.0",
-  "brief": "An American general in a khaki shirt and an officer's cap with a corncob pipe, squinting at the distance, palms and a landing-craft beach blurred behind him. An invented person: the face, the name and the likeness are fictional and must not resemble any real historical figure."
+  "brief": "A young Soviet tank commander in a padded leather helmet and dark overalls, goggles pushed up, grease-smudged determined face, a steel turret hatch and dusty steppe behind. An invented person: the face, the name and the likeness are fictional and must not resemble any real historical figure."
  },
  "commander_trait": {
   "asset": "crossed_skis_poles",
@@ -53,11 +48,6 @@
   "asset": "anvil_and_hammer",
   "build": "0.4.0",
   "brief": "A blacksmith's anvil with a heavy hammer resting across it, a few glowing sparks, one bold object. Bold two-colour carved print."
- },
- "decision_category_icon": {
-  "asset": "anchor_ship_wheel",
-  "build": "0.4.0",
-  "brief": "A heavy ship's anchor crossed with a wooden helm wheel, emblem of the naval programme."
  },
  "division_emblem": {
   "asset": "bear_standing",
@@ -80,54 +70,34 @@
   "brief": "A fictional flag with a red field crossed by a broad white diagonal stripe from the lower hoist to the upper fly, and a blue triangle at the hoist."
  },
  "focus": {
-  "asset": "embassy_flags_handshake_v033",
+  "asset": "opera_mask_scroll",
   "build": "0.4.1",
-  "brief": "Diplomacy: two envoys shaking hands under two invented national flags."
+  "brief": "A Chinese opera mask on a lacquered stand beside an unrolled scroll of mountain scenery and a lute, calm 1930s cultural mood."
  },
  "gui_texture": {
   "asset": "aged_leather",
   "build": "0.4.0",
   "brief": "Worn brown leather with a fine cracked grain, faint creases and darkened edges, framed by a thin stitched border line."
  },
- "idea_spirit": {
-  "asset": "alpine_village_guard",
-  "build": "0.4.0",
-  "brief": "Swiss mountain villagers with rifles and a cowbell standing watch above a snowy pass, calm and watchful readiness."
- },
  "leader_portrait": {
   "asset": "french_woman_premier",
   "build": "0.4.0",
   "brief": "A French woman premier in her fifties, tailored dark suit, hat with a small veil, sharp intelligent gaze, Parisian zinc rooftops behind her, tense mood before a crisis. An invented person: the face, the name and the likeness are fictional and must not resemble any real historical figure."
  },
- "mio_department": {
-  "asset": "armour_plate_mill",
-  "build": "0.4.0",
-  "brief": "A thick glowing steel armour plate emerging from heavy rolling mill rollers, sparks flying, Yugoslav steelworks in grim industrial mood."
- },
  "mio_policy": {
-  "asset": "blueprints_exchanged",
+  "asset": "coin_chest_subsidy",
   "build": "0.4.0",
-  "brief": "Two pairs of hands passing rolled blueprints to each other across a table in front of two different factory windows, patent sharing, friendly mood."
+  "brief": "An open treasure chest overflowing with coins beside a thick ledger book, a state subsidy for a Turkish arms works."
  },
  "mio_trait": {
-  "asset": "field_radio_pack",
+  "asset": "gear_cluster",
   "build": "0.4.0",
-  "brief": "A portable field radio set with dials and a coiled cable and whip antenna, resting on a map case in a Chinese army camp."
- },
- "modifier_stat_icon": {
-  "asset": "air_superiority_fighter",
-  "build": "0.4.0",
-  "brief": "A single-engined fighter plane seen from above with swept wings, and a bold arrow rising above it."
+  "brief": "A cluster of interlocking steel gears of different sizes with a drip of fresh oil, a reliable transmission built in a Polish workshop."
  },
  "news_event": {
   "asset": "aircraft_factory_visit",
   "build": "0.4.0",
   "brief": "Dignitaries in overcoats walk through a vast assembly hall lined with bare-metal aircraft fuselages, workers pausing to watch, proud and orderly."
- },
- "officer_corps_spirit": {
-  "asset": "alpine_ice_axe",
-  "build": "0.4.0",
-  "brief": "An Italian mountain officer with ice axe and rope on a high glacier, a line of troops behind him against bright peaks. Bold two-colour carved print."
  },
  "operation_icon": {
   "asset": "blueprint_unrolled",
@@ -145,19 +115,14 @@
   "brief": "A Soviet infiltrator in a worker's flat cap and oil-stained overalls, lunch tin under his arm, blank dutiful face, steaming machinery hall behind him. Grainy ink and sepia sketch. An invented person: the face, the name and the likeness are fictional and must not resemble any real historical figure."
  },
  "personal_trait": {
-  "asset": "bulging_coin_purse",
+  "asset": "chess_knight",
   "build": "0.4.0",
-  "brief": "A single fat coin purse tied at the neck with a few coins spilling out, a corrupt leader, soft flat gouache look."
+  "brief": "A single chess knight piece with a carved horse head, brilliant strategist, bold simple shape, grainy sepia ink sketch."
  },
  "raid": {
   "asset": "ammunition_shells_stack",
   "build": "0.4.0",
   "brief": "A neat pyramid of artillery shells stacked behind sandbags with a thin trail of smoke curling from the top, grainy sepia ink sketch of an Italian depot."
- },
- "report_event": {
-  "asset": "brazil_coffee_harvest",
-  "build": "0.4.0",
-  "brief": "Pickers in straw hats strip coffee cherries on a steep Brazilian hillside plantation, sacks piled beside mule carts, an overseer on horseback watching, warm hazy afternoon."
  },
  "scientist_portrait": {
   "asset": "aircraft_designer_drafting",

@@ -156,44 +156,6 @@
    ]
   },
   {
-   "family": "decision_category_icon",
-   "group": "icon",
-   "tool": "hoi4.image_icon",
-   "image": "docs/gallery/decision_category_icon.webp",
-   "sha256": "66b25d76ad95ab811dca0c26caa4dce0c1a2d28a49585031b41d1e373b75f108",
-   "encoding": "lossless WebP",
-   "native_size": [
-    52,
-    40
-   ],
-   "enlarged": 5,
-   "asset": "military_reforms",
-   "made_by": "hoi4-imagegen",
-   "brief": "A crossed sabre and rifle inside a laurel wreath, bold emblem, painted in the dark, muted Hearts of Iron IV style",
-   "prompt": "Create one Hearts of Iron IV decision category icon: A crossed sabre and rifle inside a laurel wreath, bold emblem, painted in the dark, muted Hearts of Iron IV style\n\nRequirements:\n- One centred subject with a strong, simple silhouette that stays readable at 52x40 pixels.\n- Painterly, slightly aged texture in the style of Hearts of Iron IV interface art, with readable contrast.\n- Real transparent background: no backdrop, no frame, no border, no plate behind the subject.\n- Leave a small empty margin around the subject.\n\nStyle:\n- Match the mod's own reference shelf for decision category icon art: moderately muted, dark palette dominated by black, dark grey and dark red; little or no dark outline; crisp, detailed texture; about 59% of the canvas covered by the subject (measured on 15 images).\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n\nAvoid: text; letters or numbers; watermark or signature; a drawn checkerboard pattern; a frame or border.\n\nProduce exactly one image.\n",
-   "prompt_sha256": "bb7b9e87405a54b71d97a584ae70011e3b7d5257b93e9173ea2e72b147f85ab5",
-   "provider": "chatgpt_login",
-   "model": "gpt-6-luna",
-   "reasoning_effort": "high",
-   "image_tool_model": "gpt-image-2-codex",
-   "image_quality": "medium",
-   "source_image_size": "1254x1254",
-   "date": "2026-11-02T13:52:57Z",
-   "candidate_id": "gallery.military_reforms-v1",
-   "source_pixels_sha256": "2b4489304c1f8b71f81a786be039b5eeb6778d046bbdebc10b30ce516069fa2a",
-   "processed_pixels_sha256": "2b5b1edce1bf4102b714e47f1cd14ab43b2959977d07270b17af9adf03b97dbb",
-   "recipe": {
-    "id": "icon",
-    "version": 1
-   },
-   "installed_files": [
-    {
-     "path": "gfx/interface/decisions/gallery/category_icons/decision_category_military_reforms.dds",
-     "sha256": "6a564ca0e2401b325d2c60d536a8840705e796a711c31a81b70e1a56ceba062a"
-    }
-   ]
-  },
-  {
    "family": "doctrine",
    "group": "icon",
    "tool": "hoi4.image_icon",
@@ -270,44 +232,6 @@
    ]
   },
   {
-   "family": "idea_spirit",
-   "group": "icon",
-   "tool": "hoi4.image_icon",
-   "image": "docs/gallery/idea_spirit.webp",
-   "sha256": "91553bc9284c86cc04bd1ad6e738904827f3a88559efcf63afe558b6d4e73499",
-   "encoding": "lossless WebP",
-   "native_size": [
-    60,
-    68
-   ],
-   "enlarged": 4,
-   "asset": "war_economy",
-   "made_by": "hoi4-imagegen",
-   "brief": "Artillery shells beside a smoking factory chimney, a war economy national spirit, painted in the dark, muted Hearts of Iron IV style",
-   "prompt": "Create one Hearts of Iron IV idea and national spirit picture: Artillery shells beside a smoking factory chimney, a war economy national spirit, painted in the dark, muted Hearts of Iron IV style\n\nRequirements:\n- One centred subject with a strong, simple silhouette that stays readable at 60x68 pixels.\n- Painterly, slightly aged texture in the style of Hearts of Iron IV interface art, with readable contrast.\n- Real transparent background: no backdrop, no frame, no border, no plate behind the subject.\n- Leave a small empty margin around the subject.\n\nStyle:\n- Match the mod's own reference shelf for idea and national spirit picture art: moderately muted, dark palette dominated by black, dark grey and dark red; little or no dark outline; crisp, detailed texture; about 60% of the canvas covered by the subject (measured on 18 images).\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n\nAvoid: text; letters or numbers; watermark or signature; a drawn checkerboard pattern; a frame or border.\n\nProduce exactly one image.\n",
-   "prompt_sha256": "d5e4167391e5d94410055410e598fa3147fa671f8c76dfbdfd68e2e90687037b",
-   "provider": "chatgpt_login",
-   "model": "gpt-6-luna",
-   "reasoning_effort": "high",
-   "image_tool_model": "gpt-image-2-codex",
-   "image_quality": "medium",
-   "source_image_size": "1254x1254",
-   "date": "2026-11-02T13:51:48Z",
-   "candidate_id": "gallery.war_economy-v1",
-   "source_pixels_sha256": "104a9b1dab451182c2fbcd7820be06d685573c6a89bbd0d51aec22e693079bf1",
-   "processed_pixels_sha256": "126536b77dc0adcfb5c57507005972290cb8e1184c22f4d5d97c8efc44c3fa7d",
-   "recipe": {
-    "id": "icon",
-    "version": 1
-   },
-   "installed_files": [
-    {
-     "path": "gfx/interface/ideas/gallery/idea_war_economy.dds",
-     "sha256": "8bd02401d71ec369d2b7b63e258340015a25d117c2655659bbba83cb2c384a20"
-    }
-   ]
-  },
-  {
    "family": "medal",
    "group": "icon",
    "tool": "hoi4.image_icon",
@@ -346,44 +270,6 @@
     {
      "path": "gfx/interface/medals/gallery/medal_icon_star_of_valor_small.dds",
      "sha256": "b4ccec0599d7db87929fbfb4fa89a1d082ab3b1053833ee71b89204b1716a3ea"
-    }
-   ]
-  },
-  {
-   "family": "mio_department",
-   "group": "icon",
-   "tool": "hoi4.image_icon",
-   "image": "docs/gallery/mio_department.webp",
-   "sha256": "5230e3bf8a5ec3bf8810dbe3403ac86688469ce6d59fd4d96f1159b4d7596ae3",
-   "encoding": "lossless WebP",
-   "native_size": [
-    48,
-    48
-   ],
-   "enlarged": 5,
-   "asset": "tank_design_bureau",
-   "made_by": "hoi4-imagegen",
-   "brief": "A blueprint of a tank with a drafting compass lying on it, painted in the dark, muted Hearts of Iron IV style",
-   "prompt": "Create one Hearts of Iron IV military industrial organization department icon: A blueprint of a tank with a drafting compass lying on it, painted in the dark, muted Hearts of Iron IV style\n\nRequirements:\n- One centred subject with a strong, simple silhouette that stays readable at 48x48 pixels.\n- Painterly, slightly aged texture in the style of Hearts of Iron IV interface art, with readable contrast.\n- Real transparent background: no backdrop, no frame, no border, no plate behind the subject.\n- Leave a small empty margin around the subject.\n\nStyle:\n- Match the mod's own reference shelf for military industrial organization department icon art: moderately muted, dark palette dominated by black, dark grey and dark blue; little or no dark outline; crisp, detailed texture; about 55% of the canvas covered by the subject (measured on 15 images).\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n\nAvoid: text; letters or numbers; watermark or signature; a drawn checkerboard pattern; a frame or border.\n\nProduce exactly one image.\n",
-   "prompt_sha256": "6eb44dd5605d44611bd10746d019776ed53f29749f834b9159a93a7a8a276502",
-   "provider": "chatgpt_login",
-   "model": "gpt-6-luna",
-   "reasoning_effort": "high",
-   "image_tool_model": "gpt-image-2-codex",
-   "image_quality": "medium",
-   "source_image_size": "1254x1254",
-   "date": "2026-11-02T13:53:54Z",
-   "candidate_id": "gallery.tank_design_bureau-v1",
-   "source_pixels_sha256": "bbf8ad27b8d7bc13d38faf01da9aa2875137d4deb1b476d3e9831a8dce73664a",
-   "processed_pixels_sha256": "5080219d77dcf9ea6fbc9be98ec0f28a68bdcf5e0403c3982a0eb621d5e240c3",
-   "recipe": {
-    "id": "icon",
-    "version": 1
-   },
-   "installed_files": [
-    {
-     "path": "gfx/interface/military_industrial_organization/department_icons/gallery/mio_department_tank_design_bureau.dds",
-     "sha256": "8335f359d1c6f1f47352e7ce6764f721dacba87f2cdecf29af0955e4fc46ca70"
     }
    ]
   },
@@ -460,44 +346,6 @@
     {
      "path": "gfx/interface/military_industrial_organization/trait_icons/gallery/mio_trait_improved_armour.dds",
      "sha256": "7e39bda5238bb52dbc9e7c7de7ff7f03ff714825acc9e62d8c1c2904e7f0b883"
-    }
-   ]
-  },
-  {
-   "family": "officer_corps_spirit",
-   "group": "icon",
-   "tool": "hoi4.image_icon",
-   "image": "docs/gallery/officer_corps_spirit.webp",
-   "sha256": "1282237d73c7a0d9849ce75282efb7021b5d806f6c51178ed712ed2fb6860018",
-   "encoding": "lossless WebP",
-   "native_size": [
-    45,
-    45
-   ],
-   "enlarged": 5,
-   "asset": "professional_officers",
-   "made_by": "hoi4-imagegen",
-   "brief": "A peaked officer's cap and a sabre resting on a staff map table, painted in the dark, muted Hearts of Iron IV style",
-   "prompt": "Create one Hearts of Iron IV officer corps spirit icon: A peaked officer's cap and a sabre resting on a staff map table, painted in the dark, muted Hearts of Iron IV style\n\nRequirements:\n- One centred subject with a strong, simple silhouette that stays readable at 45x45 pixels.\n- Painterly, slightly aged texture in the style of Hearts of Iron IV interface art, with readable contrast.\n- Real transparent background: no backdrop, no frame, no border, no plate behind the subject.\n- Leave a small empty margin around the subject.\n\nStyle:\n- Match the mod's own reference shelf for officer corps spirit icon art: moderately muted, dark palette dominated by black, brown and dark grey; little or no dark outline; crisp, detailed texture; about 58% of the canvas covered by the subject (measured on 15 images).\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n\nAvoid: text; letters or numbers; watermark or signature; a drawn checkerboard pattern; a frame or border.\n\nProduce exactly one image.\n",
-   "prompt_sha256": "a1924f272c2a4e40d2fa2343176e16a242cd9c8a698d7409cfd30d0306df78b5",
-   "provider": "chatgpt_login",
-   "model": "gpt-6-luna",
-   "reasoning_effort": "high",
-   "image_tool_model": "gpt-image-2-codex",
-   "image_quality": "medium",
-   "source_image_size": "1254x1254",
-   "date": "2026-11-02T13:51:46Z",
-   "candidate_id": "gallery.professional_officers-v1",
-   "source_pixels_sha256": "4a19e8dea626af42458e8a581e80ed3dd9aba8fcfac5fbdfdfd989b5e6191ee8",
-   "processed_pixels_sha256": "5c6d4d8e51101789f8758d0983cef1fd07f4702dd94f39a78650702b2d760c78",
-   "recipe": {
-    "id": "icon",
-    "version": 1
-   },
-   "installed_files": [
-    {
-     "path": "gfx/interface/officer_corp/spirits/gallery/spirit_professional_officers.dds",
-     "sha256": "ef6950235c54540d47c066047842b04c06d562c0685efab85256c0780786ba4d"
     }
    ]
   },
@@ -692,52 +540,6 @@
    ]
   },
   {
-   "family": "achievement",
-   "group": "picture",
-   "tool": "hoi4.image_picture",
-   "image": "docs/gallery/achievement.webp",
-   "sha256": "bf60a8e2ca10ee2d797fc051df0707934d72f02ff7ef73399ca6ba5f979f2d96",
-   "encoding": "lossless WebP",
-   "native_size": [
-    64,
-    64
-   ],
-   "enlarged": 4,
-   "asset": "hold_the_line",
-   "made_by": "hoi4-imagegen",
-   "brief": "A tattered battle flag planted on a pile of sandbags, painted in the dark, muted Hearts of Iron IV style",
-   "prompt": "Create one Hearts of Iron IV achievement icon: A tattered battle flag planted on a pile of sandbags, painted in the dark, muted Hearts of Iron IV style\n\nRequirements:\n- One original subject, centred, compact and readable at 64x64 pixels, with strong contrast and a simple silhouette.\n- Real transparent background: no achievement frame, no square background, no red cross, no plate behind the subject.\n- Painterly, slightly aged texture in the style of Hearts of Iron IV interface art.\n\nStyle:\n- Match the mod's own reference shelf for achievement icon art: moderately muted, dark palette dominated by dark grey, black and brown; partial dark outline; crisp, detailed texture; about 96% of the canvas covered by the subject (measured on 18 images).\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n\nAvoid: text; letters or numbers; watermark or signature; a drawn checkerboard pattern; a frame or border; a red cross.\n\nProduce exactly one image.\n",
-   "prompt_sha256": "8e938c177763724c2e1a145eb0b635f8a0a854c9245d5cccbe00d725e84153e4",
-   "provider": "chatgpt_login",
-   "model": "gpt-6-luna",
-   "reasoning_effort": "high",
-   "image_tool_model": "gpt-image-2-codex",
-   "image_quality": "medium",
-   "source_image_size": "1254x1254",
-   "date": "2026-11-02T13:57:53Z",
-   "candidate_id": "gallery.hold_the_line-v1",
-   "source_pixels_sha256": "a2957fa6652daf3e0ff9ed5ac7cabd5e09a96ce50139a091298bd802a1e4cc6a",
-   "processed_pixels_sha256": "551e367c74e0363f738ae1f2b37b9adfcb9b76eb784d35e51b8fd5921980625c",
-   "recipe": {
-    "id": "achievement",
-    "version": 1
-   },
-   "installed_files": [
-    {
-     "path": "gfx/achievements/hold_the_line.dds",
-     "sha256": "5f68b8a4b53bcdb0603797c9ea35db2935ea5d31d4944e59c942cc82b8280cb4"
-    },
-    {
-     "path": "gfx/achievements/hold_the_line_grey.dds",
-     "sha256": "7ba0c7a3020d996a88fa16cc2b24c541b4e254fff76682ebe8f4ed189f987990"
-    },
-    {
-     "path": "gfx/achievements/hold_the_line_not_eligible.dds",
-     "sha256": "3fa57d7e5ae36e98c21cccf12f897b7b54d9da60ea243d79f21638c0ab63b7cd"
-    }
-   ]
-  },
-  {
    "family": "decision_category_picture",
    "group": "picture",
    "tool": "hoi4.image_picture",
@@ -848,44 +650,6 @@
     {
      "path": "gfx/interface/operations/gallery/pictures/phase_night_infiltration.dds",
      "sha256": "27dbe3815f1c33d4d2dcf00cfdb529ffdf477174f7efdfa68be1172207c7b46d"
-    }
-   ]
-  },
-  {
-   "family": "report_event",
-   "group": "picture",
-   "tool": "hoi4.image_picture",
-   "image": "docs/gallery/report_event.webp",
-   "sha256": "ac56596dd99e1cb31b8a8648046adb77b60b33cfc883e1a435dba4d2d46e1f28",
-   "encoding": "lossless WebP",
-   "native_size": [
-    210,
-    176
-   ],
-   "enlarged": 2,
-   "asset": "winter_border",
-   "made_by": "hoi4-imagegen",
-   "brief": "Two soldiers in greatcoats at a snowy border checkpoint with a striped barrier, an old photograph",
-   "prompt": "Create one Hearts of Iron IV report event picture: Two soldiers in greatcoats at a snowy border checkpoint with a striped barrier, an old photograph\n\nRequirements:\n- A documentary-style scene that fills the whole frame, composed for a 210x176 crop.\n- The report-card treatment (sepia, grain, tilt, shadow) is applied afterwards by the tool, so do not draw a border, a shadow or a tilt.\n\nStyle:\n- Match the mod's own reference shelf for report event picture art: muted, low-saturation, mid-tone palette dominated by brown, black and orange; little or no dark outline; crisp, detailed texture; about 86% of the canvas covered by the subject (measured on 18 images).\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n\nAvoid: text, captions or headlines; watermark or signature; a frame or border.\n\nProduce exactly one image.\n",
-   "prompt_sha256": "5f41d1da48b80c763e39b7beaa4a5f15e3829ffccaf579f3d67fc905362749d1",
-   "provider": "chatgpt_login",
-   "model": "gpt-6-luna",
-   "reasoning_effort": "high",
-   "image_tool_model": "gpt-image-2-codex",
-   "image_quality": "low",
-   "source_image_size": "1369x1149",
-   "date": "2026-11-02T13:56:57Z",
-   "candidate_id": "gallery.winter_border-v1",
-   "source_pixels_sha256": "f346682016022d8139aa3630dd090f412fd3a2f077e0393e81a0b64b7d0895b6",
-   "processed_pixels_sha256": "f2c899e7adf56a9109e3a553280c85d9a3c5a490144954bf7fdfa699db2b1893",
-   "recipe": {
-    "id": "report_card",
-    "version": 2
-   },
-   "installed_files": [
-    {
-     "path": "gfx/event_pictures/gallery/report_event_winter_border.dds",
-     "sha256": "eb9e8a5bb816e299e8e27dc12a9ad3ea5461bec69ce56f9ef936a8759f0f5006"
     }
    ]
   },
@@ -1464,44 +1228,6 @@
     {
      "path": "gfx/interface/gallery/gui_panel_leather.dds",
      "sha256": "2ab045ac2b6f54f6cdca08b334319e7987284f0b434352a428900f5ff2efbdaf"
-    }
-   ]
-  },
-  {
-   "family": "modifier_stat_icon",
-   "group": "interface",
-   "tool": "hoi4.image_interface",
-   "image": "docs/gallery/modifier_stat_icon.webp",
-   "sha256": "288ecc4ac784c4990e39c5e275e9ce645d6facf69f9590d30fcb8914d9c9d54e",
-   "encoding": "lossless WebP",
-   "native_size": [
-    30,
-    20
-   ],
-   "enlarged": 8,
-   "asset": "supply_bonus",
-   "made_by": "hoi4-imagegen",
-   "brief": "A small crate with a green upward arrow, painted in the dark, muted Hearts of Iron IV style",
-   "prompt": "Create one Hearts of Iron IV modifier tooltip stat icon: A small crate with a green upward arrow, painted in the dark, muted Hearts of Iron IV style\n\nRequirements:\n- Match the style of Hearts of Iron IV interface art; the exact size is 30x20 pixels.\n- Real transparent background (alpha), not a drawn checkerboard.\n\nStyle:\n- Match the mod's own reference shelf for modifier tooltip stat icon art: moderately muted, mid-tone palette dominated by black, dark grey and grey; partial dark outline; crisp, detailed texture; about 54% of the canvas covered by the subject (measured on 15 images).\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n\nAvoid: text; letters or numbers; watermark or signature; a drawn checkerboard pattern; a frame or border.\n\nProduce exactly one image.\n",
-   "prompt_sha256": "bb16de06f08656d57b8643c65c2eaeefa1120b507c453b230d33d9e702653a7f",
-   "provider": "chatgpt_login",
-   "model": "gpt-6-luna",
-   "reasoning_effort": "high",
-   "image_tool_model": "gpt-image-2-codex",
-   "image_quality": "medium",
-   "source_image_size": "1536x1024",
-   "date": "2026-11-02T14:00:23Z",
-   "candidate_id": "gallery.supply_bonus-v1",
-   "source_pixels_sha256": "13475541a63042e6d2d31d705ba6653b55f8d9c3c089c1bbaa41850823ef8c02",
-   "processed_pixels_sha256": "86ca3d8d57aaaefb793587c5962c0e639efaf1a49d64a079bed3e3c2ef877ddb",
-   "recipe": {
-    "id": "icon",
-    "version": 1
-   },
-   "installed_files": [
-    {
-     "path": "gfx/interface/modifiers/gallery/modifier_supply_bonus.dds",
-     "sha256": "b00fbe7a8cc6334a59bdf1fd4fb039ea029174bf8880f2c19cc51a2cce66abd5"
     }
    ]
   },

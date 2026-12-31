@@ -4,7 +4,7 @@
 
 Every example below was made by the tool itself on the [ChatGPT login](chatgpt-login.md) with version 0.3 or later: planned, generated, processed and validated by `hoi4-imagegen`, and passed by its check against the game's own art. Each is shown at its native size on a dark tile, enlarged by a whole number when small so the pixels stay crisp. Nothing is retouched. They are files the tool made, not in-game captures. The [big gallery](gallery/big/README.md) has many more per family beside vanilla references, and [`gallery/examples.json`](gallery/examples.json) lists the brief and build of each example here.
 
-<p align="center"><a href="gallery/contact-sheet.webp"><img src="gallery/contact-sheet.webp" alt="One current example of each still family" width="100%"></a></p>
+<p align="center"><a href="gallery/contact-sheet.webp"><img src="gallery/contact-sheet.webp" alt="Current examples of the pictured families" width="100%"></a></p>
 
 ## How to read an entry
 
@@ -215,8 +215,6 @@ common/decisions/ARG.txt:764 icon = oil -> interface/decisions.gfx:723 GFX_decis
 
 ### decision_category_icon
 
-<img src="gallery/decision_category_icon.webp" alt="Example decision_category_icon asset made by hoi4-imagegen" width="156">
-
 | | |
 |---|---|
 | Group and tool | icon, `hoi4.image_icon` |
@@ -374,8 +372,6 @@ common/ideas/CSA.txt:8 picture = generic_air_manufacturer_2 -> interface/ideas.g
 
 ### idea_spirit
 
-<img src="gallery/idea_spirit.webp" alt="Example idea_spirit asset made by hoi4-imagegen" width="180">
-
 | | |
 |---|---|
 | Group and tool | icon, `hoi4.image_icon` |
@@ -454,8 +450,6 @@ interface/countrypoliticsview.gfx:503 GFX_ideology_communism_group, :498 GFX_ide
 </details>
 
 ### mio_department
-
-<img src="gallery/mio_department.webp" alt="Example mio_department asset made by hoi4-imagegen" width="144">
 
 **Vanilla form (since 0.3.2).** Measured on the 337 vanilla department icons (`generic_mio_department_icon_air_transport`, `generic_mio_department_icon_armored_car_conversion`): one piece of equipment as a bold, flat icon, tinted one saturated colour by its type (aircraft red or blue, land equipment olive green, ships steel blue), with a thin dark outline and often one small accent symbol such as circular arrows, a rising zigzag arrow, a wrench or gears. It covers 57 percent of the canvas, and 31 percent of its pixels are strongly coloured. Grey or metallic shading, scenes and blueprints are never part of it.
 
@@ -538,8 +532,6 @@ interface/military_industrial_organization/industrial_organization_policies_and_
 </details>
 
 ### officer_corps_spirit
-
-<img src="gallery/officer_corps_spirit.webp" alt="Example officer_corps_spirit asset made by hoi4-imagegen" width="135">
 
 | | |
 |---|---|
@@ -733,8 +725,6 @@ Planned with `hoi4.image_picture`.
 
 ### achievement
 
-<img src="gallery/achievement.webp" alt="Example achievement asset made by hoi4-imagegen" width="192">
-
 | | |
 |---|---|
 | Group and tool | picture, `hoi4.image_picture` |
@@ -917,8 +907,6 @@ common/operation_phases/lar_historical_operations.txt:47 picture = GFX_phase_bru
 </details>
 
 ### report_event
-
-<img src="gallery/report_event.webp" alt="Example report_event asset made by hoi4-imagegen" width="210">
 
 | | |
 |---|---|
@@ -1474,8 +1462,6 @@ interface/*.gui name sprites in full
 </details>
 
 ### modifier_stat_icon
-
-<img src="gallery/modifier_stat_icon.webp" alt="Example modifier_stat_icon asset made by hoi4-imagegen" width="120">
 
 | | |
 |---|---|

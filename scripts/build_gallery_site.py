@@ -29,6 +29,7 @@ import make_gallery_big as m  # noqa: E402
 import hide_families  # noqa: E402
 
 HELD = hide_families.hidden()  # families kept out of the public gallery, see hide_families.py
+HELD_PICTURES = hide_families.hidden_pictures()  # single pictures kept out, as family/asset
 CACHE = os.path.join(m.WORK, "vanilla-check-cache.json")
 COMPARE = os.environ.get("GALLERY_COMPARE", "")
 MIN_BUILD = "0.3.4"  # older processing is hidden unless the image was processed again on a current build
@@ -91,6 +92,8 @@ def build(repo):
     index, manifest = {}, []
     for section, mod, res, fams in sections:
         for fam, asset, rec in entries(mod, res, fams):
+            if f"{fam}/{asset}" in HELD_PICTURES:
+                continue
             made, processed = rec.get("tool_version") or "0", rec.get("process_version") or rec.get("tool_version") or "0"
             if made < "0.3" or processed < MIN_BUILD or rec.get("validation") != "pass" or not rec.get("processed"):
                 continue

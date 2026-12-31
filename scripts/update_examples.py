@@ -21,7 +21,9 @@ import hide_families  # noqa: E402
 
 TILE = (38, 39, 46)
 # hand picks for the README's six examples (varied focus frames, 0.3.3 technology side view)
-PICKS = {"focus": "embassy_flags_handshake_v033", "technology": "sloped_armour_medium_tank", "leader_portrait": "french_woman_premier"}
+PICKS = {"focus": "opera_mask_scroll", "technology": "sloped_armour_medium_tank", "leader_portrait": "french_woman_premier",
+         "commander_portrait": "soviet_tank_commander", "mio_department": "depot_trucks_crates", "mio_policy": "coin_chest_subsidy",
+         "mio_trait": "gear_cluster", "personal_trait": "chess_knight"}
 HELD_NOTE = "An example follows when hoi4-imagegen 0.3.4 lands; the 0.2.x example was removed."
 
 
