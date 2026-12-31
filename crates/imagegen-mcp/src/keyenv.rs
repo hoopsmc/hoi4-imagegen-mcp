@@ -15,6 +15,7 @@ use std::collections::HashMap;
 use std::sync::Mutex;
 
 use imagegen_core::config::EnvSource;
+use provider_chatgpt_login::store::read_password;
 
 /// Environment variable that turns the lookup of Setup's saved keys on (`1`) or off (`0`), overriding the platform default.
 pub const SETUP_KEYCHAIN_ENV: &str = "HOI4_IMAGEGEN_SETUP_KEYCHAIN";
@@ -81,10 +82,7 @@ impl<E: EnvSource> EnvSource for SetupKeyEnv<E> {
             return None;
         }
         let mut cache = self.cache.lock().ok()?;
-        cache
-            .entry(field.to_string())
-            .or_insert_with(|| keyring::Entry::new(SETUP_SERVICE, &setup_account(field)).ok()?.get_password().ok().filter(|v| !v.is_empty()))
-            .clone()
+        cache.entry(field.to_string()).or_insert_with(|| read_password(SETUP_SERVICE, &setup_account(field)).ok()?.filter(|v| !v.is_empty())).clone()
     }
 }
 
