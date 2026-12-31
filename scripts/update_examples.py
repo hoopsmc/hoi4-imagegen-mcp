@@ -17,10 +17,13 @@ from PIL import Image
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import make_gallery_big as m  # noqa: E402
+import hide_families  # noqa: E402
 
 TILE = (38, 39, 46)
 # hand picks for the README's six examples (varied focus frames, 0.3.3 technology side view)
-PICKS = {"focus": "embassy_flags_handshake_v033", "technology": "sloped_armour_medium_tank", "leader_portrait": "french_woman_premier"}
+PICKS = {"focus": "opera_mask_scroll", "technology": "sloped_armour_medium_tank", "leader_portrait": "french_woman_premier",
+         "commander_portrait": "soviet_tank_commander", "mio_department": "depot_trucks_crates", "mio_policy": "coin_chest_subsidy",
+         "mio_trait": "gear_cluster", "personal_trait": "chess_knight"}
 HELD_NOTE = "An example follows when hoi4-imagegen 0.3.4 lands; the 0.2.x example was removed."
 
 
@@ -46,7 +49,7 @@ def main(repo, only=None):
     manifest = json.load(open(os.path.join(big, "manifest.json"), encoding="utf-8"))["images"]
     by_fam = {}
     for e in manifest:
-        if e["section"] == "vanilla":
+        if e["section"] == "vanilla" and e["family"] not in hide_families.hidden():
             by_fam.setdefault(e["family"], []).append(e)
     gallery = os.path.join(repo, "docs", "gallery")
     fams_md = os.path.join(repo, "docs", "families.md")

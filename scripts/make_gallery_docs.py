@@ -172,7 +172,9 @@ def source_info(rec):
 def export():
     rows = results()
     os.makedirs(OUT, exist_ok=True)
-    order = [f for f in family_order() if f in rows]
+    import hide_families
+
+    order = [f for f in family_order() if f in rows and f not in hide_families.hidden()]
     fams_group = {f["family"]: f["group"] for f in cli("families")["families"]}
     manifest = []
     tiles = []
@@ -303,8 +305,10 @@ IMPORT_CALLS = {
 
 
 def docs():
+    import hide_families
+
     rows = results()
-    order = [f for f in family_order() if f in rows]
+    order = [f for f in family_order() if f in rows and f not in hide_families.hidden()]
     lk = lookups()
     manifest = {m["family"]: m for m in json.load(open(os.path.join(OUT, "manifest.json"), encoding="utf-8"))["images"]}
     fams = {f: cli("families", f)["family"] for f in order}
@@ -411,6 +415,9 @@ def docs():
     path = os.path.join(ROOT, "docs", "families.md")
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(out) + "\n")
+    import family_kinds
+
+    family_kinds.main()
     print("wrote", path, len(order), "families")
 
 

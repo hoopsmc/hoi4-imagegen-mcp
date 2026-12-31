@@ -472,6 +472,11 @@ pub fn build_prompt_with_look(
 ) -> PromptPlan {
     let subst = |s: &str| fill_rule(profile, canvas, s);
     let mut text = format!("Create one Hearts of Iron IV {}: {}\n", profile.family.label(), brief.trim());
+    // what the thing is comes before every form rule, measured form note and style line. A style pack with its own
+    // form replaces the vanilla one, and the two sentences describe vanilla's
+    if !profile.overridden.iter().any(|o| o == PACK_FORM) {
+        text.push_str(&profile.family.kind_lines());
+    }
     text.push_str("\nRequirements:\n");
     if let Some(line) = vertical_scroll_rule(profile, canvas) {
         text.push_str(&format!("- {line}\n"));
@@ -530,6 +535,9 @@ pub fn build_prompt_with_look(
     text.push_str("\nProduce exactly one image.\n");
     PromptPlan { sha256: sha256_hex(text.as_bytes()), text, negative }
 }
+
+/// Marker in [`Profile::overridden`]: a style pack's own form replaced the family's rules.
+pub const PACK_FORM: &str = "pack_form";
 
 /// The neutral form sentence used in place of the family's form sentence when the caller sends style anchors.
 pub const CALLER_FORM_RULE: &str = "Take the frame, outline and overall form from the style anchor images, not from a fixed family form; the size, transparency, margin and readability requirements here still apply.";
@@ -658,6 +666,22 @@ mod tests {
         assert!(valid_plan_id("plan-0123456789abcdef"));
         for bad in ["plan-../../x", "plan-0123456789ABCDEF", "plan-0123", "x", "plan-0123456789abcdeg"] {
             assert!(!valid_plan_id(bad), "{bad}");
+        }
+    }
+
+    #[test]
+    fn the_concern_prompt_says_what_a_company_logo_is_before_any_measurement() {
+        let mut p = ProfileSet::builtin().for_family(Family::IdeaConcern).unwrap().clone();
+        let note = crate::subfamily::for_family(Family::IdeaConcern).unwrap().get("naval").unwrap().form_note.clone().unwrap();
+        p.imagegen.prompt.rules.insert(1, note.clone());
+        let text = build_prompt(&p, [64, 64], "a shipyard company", None, &[], true, Some("MEASURED STYLE")).text;
+        let kind = Family::IdeaConcern.kind();
+        assert!(
+            kind.is.starts_with("the logo of one company") && kind.is.ends_with("readable at 64 pixels") && kind.never.contains("painted medallion")
+        );
+        let at = |s: &str| text.find(s).unwrap_or_else(|| panic!("{s} is not in the prompt: {text}"));
+        for sentence in [&kind.is, &kind.never] {
+            assert!(at(sentence) < at("Requirements:") && at(sentence) < at(&note) && at(sentence) < at("MEASURED STYLE"));
         }
     }
 

@@ -687,7 +687,7 @@ pub fn is_national_focus(icon: &SetIcon) -> bool {
 /// never a logo. There is no landmark kind: a landscape behind the subject breaks vanilla's medallion, and the model
 /// drew another country's landmark (Westminster behind an Irish intelligence folder, 2026-11-09).
 pub const NATIONAL_ELEMENTS: &[(&str, &str)] = &[
-    ("flag", "the country's flag flying as part of the scene (behind the subject, on a mast or on a pole)"),
+    ("flag", "the country's flag flying as part of the emblem (behind the subject, on a mast or on a pole)"),
     ("emblem", "the country's national emblem or instrument worked into the subject itself (carved, embroidered or painted on it)"),
     ("knotwork", "the country's traditional cross or knotwork worked into the frame or the subject"),
     ("sash", "the country's flag colours as a ribbon, sash or banner worked into the wreath or the frame"),
@@ -844,7 +844,7 @@ pub fn icon_brief_coloured(icon: &SetIcon, set_size: usize, colour: &str, nation
     // a national element only where the country is known: "the country's flag" alone got another country's colours
     match (national.and_then(|k| NATIONAL_ELEMENTS.iter().find(|(name, _)| *name == k)), nation) {
         (Some((_, what)), Some(adj)) => brief.push_str(&format!(
-            " This focus is directly national, so it carries exactly one national element, part of the scene and never a logo, badge or emblem stuck onto an object: {}. Use this kind of element only, not a flag or harp on top of it.",
+            " This focus is directly national, so it carries exactly one national element, part of the emblem and never a logo, badge or emblem stuck onto an object: {}. Use this kind of element only, not a flag or harp on top of it.",
             what.replace("the country's", &format!("the {adj}"))
         )),
         _ => brief.push_str(" No national symbols or emblems of any country and no national colours as trim."),

@@ -24,7 +24,7 @@
 
 In [HOI4 Agentic Setup](#quick-start), select **Install hoi4-imagegen**. Your coding agent can then generate artwork for the mod.
 
-[![HOI4 artwork by family, including focus icons and national spirits](https://hoi4factory.app/img/workshop/gallery-hoi4.gif)](docs/gallery/big/README.md)
+[![HOI4 artwork by family, including focus icons and faction logos](https://hoi4factory.app/img/workshop/gallery-hoi4.gif)](docs/gallery/big/README.md)
 
 ## What it does
 
@@ -44,11 +44,15 @@ Every image below was made by the tool on the ChatGPT login, then processed and 
 |:---:|:---:|:---:|
 | <img src="docs/gallery/focus.webp" alt="Focus icon" width="200"> | <img src="docs/gallery/leader_portrait.webp" alt="Leader portrait" width="156"> | <img src="docs/gallery/faction_logo.webp" alt="Faction logo" width="200"> |
 
-| News event picture (397x153) | Report event card (210x176) | Technology picture (146x54) |
+| News event picture (397x153) | Country flag (82x52) | Technology picture (146x54) |
 |:---:|:---:|:---:|
-| <img src="docs/gallery/news_event.webp" alt="News event picture" width="397"> | <img src="docs/gallery/report_event.webp" alt="Report event card" width="210"> | <img src="docs/gallery/technology.webp" alt="Technology picture" width="292"> |
+| <img src="docs/gallery/news_event.webp" alt="News event picture" width="397"> | <img src="docs/gallery/flag.webp" alt="Country flag" width="164"> | <img src="docs/gallery/technology.webp" alt="Technology picture" width="292"> |
 
-See many more in the [gallery](docs/gallery/big/README.md): every family beside vanilla references from the game, plus sections in the style of *The New Order* and *The Fire Rises*. It grows as more runs finish. The [documentation](docs/families.md) covers the 52 still families, each with its canvas, the names the game looks up, the processing chain, the checks, an example call and a current example, and the 4 animated sprites.
+| Division emblem | Commander trait medal | Doctrine icon |
+|:---:|:---:|:---:|
+| <img src="docs/gallery/division_emblem.webp" alt="Division emblem" width="152"> | <img src="docs/gallery/commander_trait.webp" alt="Commander trait medal" width="92"> | <img src="docs/gallery/doctrine.webp" alt="Doctrine icon" width="192"> |
+
+See many more in the [gallery](docs/gallery/big/README.md): each family shown there beside vanilla references from the game, plus sections in the style of *The New Order* and *The Fire Rises*. It grows as more runs finish. The [documentation](docs/families.md) covers the 52 still families, each with its canvas, the names the game looks up, the processing chain, the checks, an example call and, for most, a current example, and the 4 animated sprites.
 
 [![Four sprite animations showing a cog, frame, lamp and chevrons](https://hoi4factory.app/blog/hoi4-imagegen/loop-sprites.jpg)](https://hoi4factory.app/blog/hoi4-imagegen/loop-sprites.mp4)
 
