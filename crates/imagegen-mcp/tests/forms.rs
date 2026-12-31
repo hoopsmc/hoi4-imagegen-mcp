@@ -46,7 +46,11 @@ fn each_reviewed_family_prompt_states_its_vanilla_form() {
             &["landmark building form: one real-world landmark", "no ground, rock or hill", "Frame 2", "orange flame", "diorama base"],
             &["the tool adds the second frame (its highlight"],
         ),
-        ("commander_trait", &["unit leader trait form: a small military medal", "monochrome metal", "natural colours"], &["One centred symbol or object"]),
+        (
+            "commander_trait",
+            &["unit leader trait form: a small military medal", "monochrome metal", "natural colours"],
+            &["One centred symbol or object"],
+        ),
         ("division_emblem", &["division template symbol form", "solid black silhouette"], &[]),
         ("mio_trait", &["trait icon form: one small, simple glyph", "round badge, disc or plate behind the object"], &["small round coloured badge"]),
         (

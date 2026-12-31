@@ -403,6 +403,7 @@ fn in_colour_keeps_a_colour_news_strip_in_colour() {
     );
     let plan = h.engine.plan(request("news_event", json!({"style_pack": "house"}))).unwrap();
     assert!(plan.prompt.text.contains("full-colour photograph") && !plan.prompt.text.contains("black and white press photograph"));
+    assert!(!plan.prompt.text.contains("What it is:"), "vanilla's sentences would contradict the pack's form");
     let made = import(&h, "news_event", &gradient(800, 300), json!({"style_pack": "house"})).unwrap();
     let out = pixels(&h, made["path"].as_str().unwrap());
     assert_eq!((out.width, out.height), (400, 150));

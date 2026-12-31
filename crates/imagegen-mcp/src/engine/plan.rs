@@ -295,6 +295,9 @@ impl Engine {
             let (rules, negative) = pack::prompt_rules(&profile, r);
             prompt_profile.imagegen.prompt.rules = rules;
             prompt_profile.imagegen.prompt.negative = negative;
+            if pack_form {
+                prompt_profile.overridden.push(imagegen_core::plan::PACK_FORM.into());
+            }
         }
         if let Some(kind) = req.texture_kind {
             if !pack_form {

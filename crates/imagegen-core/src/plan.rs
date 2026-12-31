@@ -472,8 +472,11 @@ pub fn build_prompt_with_look(
 ) -> PromptPlan {
     let subst = |s: &str| fill_rule(profile, canvas, s);
     let mut text = format!("Create one Hearts of Iron IV {}: {}\n", profile.family.label(), brief.trim());
-    // what the thing is comes before every form rule, measured form note and style line
-    text.push_str(&profile.family.kind_lines());
+    // what the thing is comes before every form rule, measured form note and style line. A style pack with its own
+    // form replaces the vanilla one, and the two sentences describe vanilla's
+    if !profile.overridden.iter().any(|o| o == PACK_FORM) {
+        text.push_str(&profile.family.kind_lines());
+    }
     text.push_str("\nRequirements:\n");
     if let Some(line) = vertical_scroll_rule(profile, canvas) {
         text.push_str(&format!("- {line}\n"));
@@ -532,6 +535,9 @@ pub fn build_prompt_with_look(
     text.push_str("\nProduce exactly one image.\n");
     PromptPlan { sha256: sha256_hex(text.as_bytes()), text, negative }
 }
+
+/// Marker in [`Profile::overridden`]: a style pack's own form replaced the family's rules.
+pub const PACK_FORM: &str = "pack_form";
 
 /// The neutral form sentence used in place of the family's form sentence when the caller sends style anchors.
 pub const CALLER_FORM_RULE: &str = "Take the frame, outline and overall form from the style anchor images, not from a fixed family form; the size, transparency, margin and readability requirements here still apply.";
