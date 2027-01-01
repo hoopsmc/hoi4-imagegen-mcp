@@ -29,3 +29,9 @@ cargo test --workspace --no-fail-fast --locked
 ```
 
 The kit parity tests (`cargo test -p imagegen-core --locked --test kit_parity --test recipe_parity`) need Python with Pillow, numpy and OpenCV and a checkout of the kit. They print `SKIPPED` without them, unless `IMAGEGEN_REQUIRE_PARITY=1` is set, as in CI.
+
+## Run and project state
+
+- Run `cargo run --locked -p imagegen-cli -- --help` from the workspace. Read [the image skill](skill/hoi4-imagegen/SKILL.md) before preparing assets.
+- Check `CHANGELOG.md` for current behavior and GitHub issues and pull requests for planned work.
+- For a release, match the workspace version in `Cargo.toml` to a `v<version>` tag. The [release workflow](.github/workflows/release.yml) builds the targets on tag push.
