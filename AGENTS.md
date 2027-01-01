@@ -12,6 +12,9 @@ hoi4-imagegen is an MCP server and a command-line tool that make Hearts of Iron 
 
 ## Rules
 
+- Generate a complete focus icon, frame included, using prompts, anchors and references. Avoid a separate compositing tool. Ask before compositing other assets, including portrait backgrounds.
+- For a vanilla look, use muted enamel, a grey subject and dull gold. Vary wreaths, wings and rifles with occasional shields or diamonds. Reserve bolder original frames for roughly the most important quarter of the tree.
+
 - Evidence kinds stay separate, as `docs/testing.md` lists them. Synthetic fixtures are never provider evidence. Faults are injected only into recorded real responses. A layer that could not run is listed as unavailable with the reason.
 - Tests never send a request to a real provider and never read a real sign-in. The ChatGPT login tests use the recorded replay and loopback servers.
 - Never read, print or copy tokens, API keys or the stored ChatGPT sign-in.
